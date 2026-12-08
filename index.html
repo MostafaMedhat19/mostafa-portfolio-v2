@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="assets/styles.css?v=20">
+<link rel="stylesheet" href="assets/styles.css?v=26">
 </head>
 <body>
 <div class="grain" aria-hidden="true"></div>
@@ -283,6 +283,7 @@
       </ul>
     </div>
     </div>
+
     <button class="sv-back" type="button" data-close><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> رجوع</button>
   </section>
   <section class="scene-view" id="scene-approach" aria-label="طريقة الشغل">
@@ -317,6 +318,18 @@
   <section class="scene-view" id="scene-about" aria-label="عني">
     <div class="sv-bg" style="background-image:url(assets/scene-about-him.webp)"></div>
     <div class="sv-inner">
+          <div class="nb-cards">
+        <button class="hot nb-card" type="button" data-layer="story" aria-label="مين مصطفى؟">
+          <span class="hot-glow"></span><span class="hot-dot"></span><span class="hot-bubble">مين مصطفى؟</span>
+          <span class="nb-face"><img src="assets/avatar.webp" alt="" width="56" height="56"></span>
+          <span class="nb-txt"><b>مين مصطفى؟</b><i>الحكاية من أولها</i></span>
+        </button>
+        <button class="hot nb-card" type="button" data-layer="beyond" aria-label="ما وراء الكود">
+          <span class="hot-glow"></span><span class="hot-dot"></span><span class="hot-bubble">ما وراء الكود</span>
+          <span class="nb-face nb-icon">&#10022;</span>
+          <span class="nb-txt"><b>ما وراء الكود</b><i>بعيد عن الشاشة</i></span>
+        </button>
+      </div>
     <div class="wrap about-grid">
       <div class="about-copy reveal">
         <p class="label"><span class="mono">04</span> عني</p>
@@ -356,6 +369,8 @@
         <p class="label"><span class="mono">05</span> الأدوات</p>
         <h2>اللي ببني بيه</h2>
       </header>
+
+
       <div class="stack-grid">
         <div class="stack-col reveal">
           <h3>الواجهة</h3>
@@ -401,6 +416,25 @@
     </div>
     <button class="sv-back" type="button" data-close><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> رجوع</button>
   </section>
+  <div class="layer" id="layer-story" aria-hidden="true">
+    <div class="sv-bg" style="background-image:url(assets/scene-about-him.webp)"></div>
+    <div class="layer-inner">
+      <p class="label"><span class="mono">عن</span> الحكاية</p>
+      <h2>مين مصطفى؟</h2>
+      <p>بدأت أكتب كود في ثانوي، وبعدها دخلت تكنولوجيا المعلومات في جامعة القاهرة. أول حاجة عملتها كانت صفحة بسيطة، وآخر حاجة منصة كاملة ليها خمس لوحات تحكم. الفرق بينهم سنتين شغل يومي.</p>
+      <p>بشتغل على المشروع لحد ما ينزل على النت ويستخدمه ناس حقيقية. بحب الشغل اللي بيتشاف، مش اللي بيفضل في الريبو.</p>
+      <button class="sv-back layer-back" type="button" data-layer-close>رجوع</button>
+    </div>
+  </div>
+  <div class="layer" id="layer-beyond" aria-hidden="true">
+    <div class="sv-bg" style="background-image:url(assets/scene-stack.webp)"></div>
+    <div class="layer-inner">
+      <p class="label"><span class="mono">عن</span> بره الشاشة</p>
+      <h2>ما وراء الكود</h2>
+      <p>لما بسيب اللابتوب، بحب أرسم وألعب وأقرأ عن التصميم. بحب الحاجات اللي فيها تفاصيل كتير ومجهود باين، وده اللي بيخليني أهتم بالحركة الصغيرة في أي واجهة بعملها.</p>
+      <button class="sv-back layer-back" type="button" data-layer-close>رجوع</button>
+    </div>
+  </div>
 </main>
 
 <footer class="footer">
@@ -424,6 +458,6 @@
   </div>
 </div>
 
-<script src="assets/app.js?v=11"></script>
+<script src="assets/app.js?v=12"></script>
 </body>
 </html>

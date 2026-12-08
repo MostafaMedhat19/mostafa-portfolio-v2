@@ -175,6 +175,20 @@
   $$('[data-close]').forEach(function (b) { b.addEventListener('click', closeScene); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeScene(); });
 
+  /* nested layers */
+  $$('[data-layer]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var l = document.getElementById('layer-' + b.getAttribute('data-layer'));
+      if (l) { l.classList.add('is-open'); l.setAttribute('aria-hidden', 'false'); l.scrollTop = 0; }
+    });
+  });
+  $$('[data-layer-close]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var l = b.closest('.layer');
+      if (l) { l.classList.remove('is-open'); l.setAttribute('aria-hidden', 'true'); }
+    });
+  });
+
   /* ---------------- reveal on scroll ---------------- */
   var revealEls = $$('.reveal');
   $$('.hero .reveal').forEach(function (el) { el.classList.add('in'); });
