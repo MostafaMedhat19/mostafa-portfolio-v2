@@ -102,7 +102,7 @@ html[data-theme="light"] .ico-moon{display:block}
 .mobile-menu a:hover{background:var(--accent-soft)}
 
 /* ============================ hero */
-.hero{position:relative;padding:104px 0 0;overflow:hidden;min-height:100svh;display:flex;flex-direction:column}
+.hero{position:relative;padding:92px 0 0;overflow:hidden;min-height:100svh;display:flex;flex-direction:column;justify-content:space-between}
 .hero-bg{position:absolute;inset:0;pointer-events:none;z-index:0}
 .hero-glow{
   position:absolute;top:-30%;left:50%;transform:translateX(-50%);
@@ -119,12 +119,12 @@ html[data-theme="light"] .ico-moon{display:block}
 .hero-top{position:relative;z-index:2;width:min(100% - 40px, var(--max));margin-inline:auto;text-align:center}
 .kicker{display:inline-flex;align-items:center;gap:9px;font-size:13.5px;color:var(--muted);margin-bottom:20px;padding:6px 14px;border:1px solid var(--line);border-radius:999px;background:var(--surface)}
 .kicker .dot{width:6px;height:6px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px var(--accent-soft)}
-.hero h1{font-size:clamp(32px,5.6vw,68px);line-height:1.14;letter-spacing:-.025em}
+.hero h1{font-size:clamp(26px,3.9vw,50px);line-height:1.2;letter-spacing:-.02em}
 .marker{position:relative;display:inline-block;color:var(--accent)}
 .marker svg{position:absolute;right:0;left:0;bottom:-.14em;width:100%;height:.26em;color:var(--accent);opacity:.5}
-.hero-lede{margin:20px auto 0;font-size:clamp(15px,1.5vw,17.5px);color:var(--muted);max-width:54ch;line-height:1.85}
+.hero-lede{margin:14px auto 0;font-size:clamp(14px,1.25vw,16px);color:var(--muted);max-width:56ch;line-height:1.8}
 .hero-lede strong{color:var(--ink);font-weight:600}
-.hero-cta{display:flex;gap:10px;margin-top:26px;justify-content:center;flex-wrap:wrap}
+.hero-cta{display:flex;gap:10px;margin-top:20px;justify-content:center;flex-wrap:wrap}
 .btn{
   display:inline-flex;align-items:center;gap:8px;justify-content:center;padding:13px 24px;
   border-radius:999px;font-size:15px;font-weight:500;border:1px solid var(--line-strong);
@@ -140,9 +140,9 @@ html[data-theme="light"] .ico-moon{display:block}
 .btn-small:hover{border-color:var(--accent);color:var(--accent)}
 
 /* ---------- the room ---------- */
-.stage-wrap{position:relative;z-index:1;width:min(100% - 12px, 1240px);margin:clamp(18px,3vw,34px) auto 0}
-.stage{position:relative;width:100%}
-.stage svg{width:100%;height:auto;display:block;overflow:visible}
+.stage-wrap{position:relative;z-index:1;flex:1 1 auto;min-height:0;display:flex;align-items:flex-end;justify-content:center;width:min(100% - 12px, 1240px);margin:6px auto 0;padding-bottom:4px}
+.stage{position:relative;width:fit-content;max-width:100%;display:flex;justify-content:center}
+.stage svg{width:auto;height:auto;max-width:100%;max-height:58svh;display:block;overflow:visible}
 .hint{
   position:absolute;top:6%;right:50%;transform:translateX(50%);
   display:inline-flex;align-items:center;gap:8px;font-size:12.5px;color:var(--muted);
@@ -162,6 +162,8 @@ html[data-theme="light"] .ico-moon{display:block}
   content:"";position:absolute;bottom:-6px;right:22px;width:12px;height:12px;background:inherit;
   transform:rotate(45deg);border-radius:2px;
 }
+.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2.6s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:.35;transform:scale(.8)}50%{opacity:1;transform:scale(1.15)}}
 .hit{cursor:pointer}
 .hit:hover{filter:drop-shadow(0 0 12px rgba(225,29,29,.35))}
 .hit:focus{outline:none}
@@ -382,7 +384,8 @@ html[data-theme="light"] .ico-moon{display:block}
   .hero{padding-top:96px;min-height:auto}
   .hero h1{font-size:clamp(29px,8.4vw,40px)}
   .hero-lede{font-size:15px}
-  .stage-wrap{width:calc(100% + 40px);margin-inline:-20px;margin-top:22px}
+  .stage-wrap{width:calc(100% + 24px);margin-inline:-12px;margin-top:14px}
+  .stage svg{max-height:44svh}
   .stack-grid{grid-template-columns:repeat(2,1fr)}
   .btn{padding:12px 20px;font-size:14.5px}
   .contact-actions .btn{width:100%}
