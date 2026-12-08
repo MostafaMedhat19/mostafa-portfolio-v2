@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="assets/styles.css?v=26">
+<link rel="stylesheet" href="assets/styles.css?v=30">
 </head>
 <body>
 <div class="grain" aria-hidden="true"></div>
@@ -121,13 +121,6 @@
       </div>
     </div>
 
-    <div class="sound-pill">
-      <button class="sp-btn" id="soundBtn" type="button" aria-pressed="false" aria-label="تشغيل الصوت المحيط">
-        <span class="sp-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 9.5h3.2L12 5.6v12.8L7.2 14.5H4z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path class="wave" d="M15.4 9.2a4 4 0 0 1 0 5.6M18 6.8a7.6 7.6 0 0 1 0 10.4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></span>
-        <span class="sp-label">اسمع الڤايب</span>
-      </button>
-      <input class="sp-range" id="volSlider" type="range" min="0" max="100" value="70" aria-label="مستوى الصوت">
-    </div>
 
     <div class="hero-top">
       <p class="kicker"><span class="dot"></span> مهندس برمجيات · القاهرة</p>
@@ -459,5 +452,12 @@
 </div>
 
 <script src="assets/app.js?v=12"></script>
+    <div class="sound-pill">
+      <button class="sp-btn" id="soundBtn" type="button" aria-pressed="false" aria-label="تشغيل الصوت المحيط">
+        <span class="sp-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 9.5h3.2L12 5.6v12.8L7.2 14.5H4z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path class="wave" d="M15.4 9.2a4 4 0 0 1 0 5.6M18 6.8a7.6 7.6 0 0 1 0 10.4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></span>
+        <span class="sp-label">اسمع الڤايب</span>
+      </button>
+      <input class="sp-range" id="volSlider" type="range" min="0" max="100" value="70" aria-label="مستوى الصوت">
+    </div>
 </body>
 </html>
