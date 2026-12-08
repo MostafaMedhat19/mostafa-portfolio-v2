@@ -459,3 +459,17 @@ html[data-theme="dark"] .bubble{background:#f7f5f1;color:#111}
   .stage-wrap{width:100%;margin-inline:0}
   .hint{bottom:8px;font-size:11px;padding:5px 11px}
 }
+
+/* fit the scene inside the first screen */
+.hero{padding:78px 0 0}
+.hero-top{padding-top:2px}
+.hero h1{font-size:clamp(25px,3.4vw,42px);line-height:1.22}
+.hero-lede{margin-top:12px;font-size:clamp(13.5px,1.15vw,15px);max-width:60ch}
+.hero-cta{margin-top:16px}
+.kicker{margin-bottom:14px;font-size:12.5px;padding:5px 12px}
+.stage{width:min(100%, 1160px, calc((100svh - 392px) * 1.777))}
+@media (max-width:760px){
+  .hero{padding:84px 0 0}
+  .hero h1{font-size:clamp(25px,7.4vw,34px)}
+  .stage{width:100%}
+}
