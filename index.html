@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="assets/styles.css?v=9">
+<link rel="stylesheet" href="assets/styles.css?v=10">
 </head>
 <body>
 <div class="grain" aria-hidden="true"></div>
@@ -79,29 +79,29 @@
 
     <div class="stage-wrap reveal" style="--d:.2s">
       <div class="stage" id="stage">
-        <p class="hint" id="hint">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3l14 8-6 1.6L10 19z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
-          دوس على أي حاجة في الأوضة
-        </p>
         <figure class="scene" id="scene">
-          <img class="scene-base" src="assets/room.webp" srcset="assets/room-m.webp 1100w, assets/room.webp 1672w" sizes="(max-width:760px) 100vw, 1160px" width="1672" height="941" alt="أوضة شغل بالليل: مصطفى قاعد ورا المكتب، تليفون أحمر قديم، شاشة كود، لمبة، نبات، وشباك على القاهرة">
-          <img class="sprite sp-phone" src="assets/sp-phone.webp" alt="" aria-hidden="true">
-          <img class="sprite sp-plant" src="assets/sp-plant.webp" alt="" aria-hidden="true">
-          <img class="sprite sp-papers" src="assets/sp-papers.webp" alt="" aria-hidden="true">
-          <div class="fx fx-lamp" aria-hidden="true"></div>
-          <div class="fx fx-screen" aria-hidden="true"></div>
-          <div class="fx fx-him" aria-hidden="true"></div>
-          <div class="fx fx-steam" aria-hidden="true"></div>
-          <button class="hot" type="button" data-react="phone" style="--x:0%;--y:55%;--w:26%;--h:31%" aria-label="التليفون الأحمر: كلّمني"></button>
-          <button class="hot" type="button" data-react="cup" style="--x:30%;--y:64%;--w:14%;--h:22%" aria-label="فنجان القهوة"></button>
-          <button class="hot" type="button" data-react="him" style="--x:36%;--y:12%;--w:24%;--h:60%" aria-label="مصطفى: عني"></button>
-          <button class="hot" type="button" data-react="monitor" style="--x:61%;--y:26%;--w:24%;--h:42%" aria-label="الشاشة: المشاريع"></button>
-          <button class="hot" type="button" data-react="lamp" style="--x:81%;--y:18%;--w:17%;--h:24%" aria-label="اللمبة"></button>
-          <button class="hot" type="button" data-react="papers" style="--x:73%;--y:68%;--w:20%;--h:22%" aria-label="الأوراق"></button>
-          <button class="hot" type="button" data-react="window" style="--x:0%;--y:0%;--w:23%;--h:60%" aria-label="الشباك"></button>
-          <button class="hot" type="button" data-react="plant" style="--x:17%;--y:0%;--w:12%;--h:30%" aria-label="النبات"></button>
+          <div class="scene-inner">
+            <img class="scene-base base-night" src="assets/room-night.webp" width="1672" height="941" alt="أوضة شغل بالليل: مصطفى ورا المكتب، تليفون أحمر قديم، شاشة كود، لمبة، نبات، وشباك على القاهرة">
+            <img class="scene-base base-day" src="assets/room-day.webp" width="1672" height="941" alt="نفس الأوضة في ضوء النهار: مصطفى ورا المكتب، تليفون أحمر قديم، شاشة كود، لمبة، نبات، وشباك على القاهرة">
+            <div class="fx fx-lamp" aria-hidden="true"></div>
+            <div class="fx fx-screen" aria-hidden="true"></div>
+            <div class="fx fx-him" aria-hidden="true"></div>
+            <div class="fx fx-steam" aria-hidden="true"></div>
+            <button class="hot" type="button" data-react="phone" data-label="التليفون" style="--x:12%;--y:77%" aria-label="التليفون الأحمر: كلّمني"></button>
+            <button class="hot" type="button" data-react="cup" data-label="قهوة" style="--x:39%;--y:76%" aria-label="فنجان القهوة"></button>
+            <button class="hot" type="button" data-react="him" data-label="أنا" style="--x:54%;--y:42%" aria-label="مصطفى: عني"></button>
+            <button class="hot" type="button" data-react="monitor" data-label="الشغل" style="--x:78%;--y:50%" aria-label="الشاشة: المشاريع"></button>
+            <button class="hot" type="button" data-react="lamp" data-label="اللمبة" style="--x:92%;--y:38%" aria-label="اللمبة"></button>
+            <button class="hot" type="button" data-react="papers" data-label="أفكار" style="--x:89%;--y:85%" aria-label="الأوراق"></button>
+            <button class="hot" type="button" data-react="window" data-label="القاهرة" style="--x:9%;--y:28%" aria-label="الشباك"></button>
+            <button class="hot" type="button" data-react="plant" data-label="النبات" style="--x:27%;--y:14%" aria-label="النبات"></button>
+          </div>
           <div class="bubble" id="bubble" role="status" aria-live="polite"></div>
         </figure>
+        <p class="hint" id="hint">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3l14 8-6 1.6L10 19z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+          دوس على أي نقطة في الأوضة
+        </p>
       </div>
     </div>
   </section>
@@ -401,6 +401,6 @@
   </div>
 </div>
 
-<script src="assets/app.js?v=8"></script>
+<script src="assets/app.js?v=9"></script>
 </body>
 </html>
