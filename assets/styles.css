@@ -751,3 +751,6 @@ html[data-theme="light"] .scene-shade{background:linear-gradient(to top,rgba(250
   .hero-top .hero-lede{margin-bottom:28px}
 }
 @media (max-width:360px){.hero-top .btn{min-height:44px;padding-inline:18px}.hero-top .hero-cta{gap:12px}}
+.hero-top .btn-ghost{border-color:rgba(255,255,255,.5);color:#fff}
+html[data-theme="light"] .hero-top .btn-ghost{border-color:rgba(0,0,0,.28);color:#14110f}
+.hero-hint,.hero-top .hint{font-size:13px;opacity:.85}
