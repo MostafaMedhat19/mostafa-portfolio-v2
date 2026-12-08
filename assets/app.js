@@ -117,8 +117,11 @@
     if (cfg.ring) ringPhone();
     if (bubble && stage) {
       bubble.textContent = cfg.msg;
-      bubble.style.right = (parseFloat(el.getAttribute('data-bx')) || 20) + '%';
-      bubble.style.top = (parseFloat(el.getAttribute('data-by')) || 40) + '%';
+      var bx = parseFloat(el.getAttribute('data-bx')) || 20;
+      var by = parseFloat(el.getAttribute('data-by')) || 40;
+      if (bx > 62) { bubble.style.left = 'auto'; bubble.style.right = (100 - bx) + '%'; }
+      else { bubble.style.right = 'auto'; bubble.style.left = bx + '%'; }
+      bubble.style.top = by + '%';
       bubble.classList.add('show');
       clearTimeout(bubbleTimer);
       bubbleTimer = setTimeout(hideBubble, 3600);
