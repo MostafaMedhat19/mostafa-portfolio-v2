@@ -139,7 +139,7 @@ html[data-theme="light"] .ico-moon{display:block}
 .btn-ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line-strong);padding-inline:24px}
 html[data-theme="light"] .btn-ghost{border-color:#b9b2a9;color:#221f1c}
 .btn-ghost:hover{border-color:var(--ink)}
-.btn-small{padding:9px 18px;font-size:14px;background:transparent;color:var(--ink)}
+.btn-small{min-height:44px;display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:0 18px;font-size:14px;background:transparent;color:var(--ink)}
 .btn-small:hover{border-color:var(--accent);color:var(--accent)}
 
 /* ---------- the room ---------- */
@@ -242,13 +242,14 @@ html[data-theme="light"] .btn-ghost{border-color:#b9b2a9;color:#221f1c}
 .fcard-visual{position:relative;min-height:300px;overflow:hidden;background:var(--surface-2);display:grid}
 .fcard-body{padding:clamp(24px,3vw,38px);display:flex;flex-direction:column;gap:14px}
 .fcard-top{display:flex;align-items:center;justify-content:space-between;gap:12px}
-.fcard-top .num{color:var(--muted);font-size:12px}
-.tag{font-size:12px;padding:4px 11px;border-radius:999px;background:var(--accent-soft);color:var(--accent);border:1px solid rgba(225,29,29,.28)}
+.fcard-body{position:relative;overflow:hidden}
+.fcard-top .num{position:absolute;top:-26px;inset-inline-end:-8px;font-size:clamp(56px,7vw,104px);line-height:1;font-weight:700;color:transparent;-webkit-text-stroke:1.2px var(--line-strong);opacity:.38;pointer-events:none;letter-spacing:-.04em}
+.tag{font-size:12px;padding:4px 11px;border-radius:999px;background:var(--accent-soft);color:#ff7777;border:1px solid rgba(225,29,29,.28)}
 .fcard h3{font-size:clamp(21px,2.4vw,28px)}
 .fcard p{color:var(--muted);font-size:15px;line-height:1.85}
 .chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:auto}
 .chips li{font-family:var(--mono);font-size:11.5px;direction:ltr;padding:4px 9px;border-radius:7px;border:1px solid var(--line);color:var(--ink-soft);background:var(--bg)}
-.fcard-actions{display:flex;align-items:center;gap:16px;margin-top:6px;flex-wrap:wrap}
+.fcard-actions{display:flex;align-items:center;gap:12px;margin-top:8px;flex-wrap:wrap}
 .link-out{display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:500;color:var(--ink);border-bottom:1px solid transparent;transition:color .2s, border-color .2s}
 .link-out svg{width:15px;height:15px;transition:transform .2s}
 .link-out:hover{color:var(--accent);border-color:currentColor}
@@ -361,7 +362,7 @@ html[data-theme="light"] .btn-ghost{border-color:#b9b2a9;color:#221f1c}
 @keyframes pop{from{opacity:0;transform:translateY(14px) scale(.98)}}
 
 /* reveal */
-.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s cubic-bezier(.2,.7,.2,1), transform .7s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.reveal{opacity:1;transform:none;transition:opacity .5s ease, transform .5s ease}
 .reveal.in{opacity:1;transform:none}
 
 /* ============================ responsive */
@@ -514,3 +515,17 @@ html[data-theme="dark"] .bubble{background:#f7f5f1;color:#111}
 .fcard-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;transition:transform .7s cubic-bezier(.2,.7,.3,1)}
 .fcard:hover .fcard-img{transform:scale(1.035)}
 html[data-theme="light"] .fcard-visual{background:#efece6}
+
+/* ===================== works polish (review round 1) ===================== */
+@media (max-width:760px){
+  .fcard-visual{min-height:0;height:220px}
+  .fcard-body{padding:16px}
+  .fcard p{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+  .fcard-actions{gap:12px}
+  .fcard-actions .btn{flex:1 1 auto}
+  .fcard-top .num{font-size:52px;top:-4px}
+}
+@media (max-width:420px){
+  .fcard-visual{height:190px}
+}
+html[data-theme="light"] .tag{color:#b3141a}
