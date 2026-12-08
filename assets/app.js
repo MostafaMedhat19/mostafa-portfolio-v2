@@ -143,6 +143,7 @@
 
   /* ---------------- reveal on scroll ---------------- */
   var revealEls = $$('.reveal');
+  $$('.hero .reveal').forEach(function (el) { el.classList.add('in'); });
   if ('IntersectionObserver' in window && !reduce) {
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (en) {

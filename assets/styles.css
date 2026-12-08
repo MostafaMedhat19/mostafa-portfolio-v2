@@ -142,7 +142,7 @@ html[data-theme="light"] .ico-moon{display:block}
 /* ---------- the room ---------- */
 .stage-wrap{position:relative;z-index:1;flex:1 1 auto;min-height:0;display:flex;align-items:flex-end;justify-content:center;width:min(100% - 12px, 1240px);margin:6px auto 0;padding-bottom:4px}
 .stage{position:relative;width:fit-content;max-width:100%;display:flex;justify-content:center}
-.stage svg{width:auto;height:auto;max-width:100%;max-height:58svh;display:block;overflow:visible}
+.stage svg{width:min(100%, calc(58svh * 1.935));height:auto;display:block;overflow:visible;margin-inline:auto}
 .hint{
   position:absolute;top:6%;right:50%;transform:translateX(50%);
   display:inline-flex;align-items:center;gap:8px;font-size:12.5px;color:var(--muted);
@@ -385,7 +385,7 @@ html[data-theme="light"] .ico-moon{display:block}
   .hero h1{font-size:clamp(29px,8.4vw,40px)}
   .hero-lede{font-size:15px}
   .stage-wrap{width:calc(100% + 24px);margin-inline:-12px;margin-top:14px}
-  .stage svg{max-height:44svh}
+  .stage svg{width:min(100%, calc(46svh * 1.935))}
   .stack-grid{grid-template-columns:repeat(2,1fr)}
   .btn{padding:12px 20px;font-size:14.5px}
   .contact-actions .btn{width:100%}
