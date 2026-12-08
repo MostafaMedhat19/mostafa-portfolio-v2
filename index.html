@@ -16,7 +16,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="assets/styles.css?v=32">
+<link rel="stylesheet" href="assets/styles.css?v=33">
+  <link rel="stylesheet" href="assets/room.css?v=9">
 </head>
 <body>
 <div class="grain" aria-hidden="true"></div>
@@ -66,75 +67,37 @@
 
 <main id="top">
   <section class="scene-view is-active" id="scene-home" aria-label="الأوضة">
-<div class="hero">
-    <div class="scene" id="scene">
-      <div class="scene-inner">
-        <img class="scene-base base-night" src="assets/room-him-night.webp" width="1672" height="941" alt="أوضة شغل بالليل: مصطفى ورا المكتب، تليفون أحمر قديم، شاشة كود، لمبة، نبات، وشباك على القاهرة">
-        <img class="scene-base base-day" src="assets/room-him-day.webp" width="1672" height="941" alt="نفس الأوضة في ضوء النهار: مصطفى ورا المكتب، تليفون أحمر قديم، شاشة كود، لمبة، نبات، وشباك على القاهرة">
-        <div class="clouds" aria-hidden="true"></div>
-        <div class="dust" aria-hidden="true"></div>
-        <div class="fx fx-lamp" aria-hidden="true"></div>
-        <div class="fx fx-screen" aria-hidden="true"></div>
-        <div class="fx fx-him" aria-hidden="true"></div>
-        <div class="fx fx-steam" aria-hidden="true"></div>
-            <button class="hot" type="button" data-react="window" style="--x:3%;--y:27%;--w:16%;--h:52%" aria-label="الشباك: القاهرة">
-              <span class="hot-glow" aria-hidden="true"></span>
-              <span class="hot-dot" aria-hidden="true"></span>
-              <span class="hot-bubble">القاهرة</span>
-            </button>
-            <button class="hot" type="button" data-react="plant" style="--x:18%;--y:14%;--w:12%;--h:30%" aria-label="النبات">
-              <span class="hot-glow" aria-hidden="true"></span>
-              <span class="hot-dot" aria-hidden="true"></span>
-              <span class="hot-bubble">لسه عايش</span>
-            </button>
-            <button class="hot" type="button" data-react="phone" data-go="contact" style="--x:1%;--y:66%;--w:21%;--h:31%" aria-label="التليفون: كلّمني">
-              <span class="hot-glow" aria-hidden="true"></span>
-              <span class="hot-dot" aria-hidden="true"></span>
-              <span class="hot-bubble">كلّمني</span>
-            </button>
-            <button class="hot" type="button" data-react="cup" style="--x:28%;--y:65%;--w:12%;--h:18%" aria-label="فنجان القهوة">
-              <span class="hot-glow" aria-hidden="true"></span>
-              <span class="hot-dot" aria-hidden="true"></span>
-              <span class="hot-bubble">قهوة رقم ٣</span>
-            </button>
-            <button class="hot" type="button" data-react="him" data-go="about" style="--x:50%;--y:10%;--w:15%;--h:30%" aria-label="مصطفى: عني">
-              <span class="hot-glow" aria-hidden="true"></span>
-              <span class="hot-dot" aria-hidden="true"></span>
-              <span class="hot-bubble">اعرف عني</span>
-            </button>
-            <button class="hot" type="button" data-react="monitor" data-go="works" style="--x:60%;--y:30%;--w:22%;--h:40%" aria-label="الشاشة: المشاريع">
-              <span class="hot-glow" aria-hidden="true"></span>
-              <span class="hot-dot" aria-hidden="true"></span>
-              <span class="hot-bubble">افتح المشاريع</span>
-            </button>
-            <button class="hot" type="button" data-react="lamp" data-go="stack" style="--x:74%;--y:22%;--w:13%;--h:32%" aria-label="الأدوات">
-              <span class="hot-glow" aria-hidden="true"></span>
-              <span class="hot-dot" aria-hidden="true"></span>
-              <span class="hot-bubble">الأدوات</span>
-            </button>
-            <button class="hot" type="button" data-react="papers" data-go="approach" style="--x:70%;--y:70%;--w:18%;--h:20%" aria-label="الأوراق">
-              <span class="hot-glow" aria-hidden="true"></span>
-              <span class="hot-dot" aria-hidden="true"></span>
-              <span class="hot-bubble">طريقة الشغل</span>
-            </button>
-        <div class="scene-shade" aria-hidden="true"></div>
+    <div class="rm" id="room" data-mode="day">
+      <div class="rm-bg" aria-hidden="true"></div>
+      <div class="rm-stage" id="roomStage">
+        <img class="rl rl-plate" src="assets/room/plate.webp" alt="أوضة مطور قديمة بالأبيض والأسود، شباك على القاهرة" width="1672" height="941" fetchpriority="high">
+        <img class="rl rl-books" src="assets/room/books.webp" alt="رفوف الكتب" style="left:64.593%;top:45.165%;width:13.337%;height:15.940%" data-obj="books" data-tip="العدة اللي بشتغل بيها" data-go="stack">
+        <img class="rl rl-papers" src="assets/room/papers.webp" alt="رسومات ومخططات" style="left:62.081%;top:86.079%;width:29.486%;height:13.709%" data-obj="papers" data-tip="من أول الفكرة لحد الإطلاق" data-go="approach">
+        <img class="rl rl-notebook" src="assets/room/notebook.webp" alt="دفتر مفتوح" style="left:37.022%;top:83.634%;width:27.153%;height:8.820%" data-obj="notebook" data-tip="الحكاية مش كلها كود" data-go="about">
+        <img class="rl rl-laptop" src="assets/room/laptop.webp" alt="لابتوب" style="left:14.773%;top:58.767%;width:25.179%;height:27.418%" data-obj="laptop" data-tip="شغلي كله هنا" data-go="works">
+        <img class="rl rl-lamp" src="assets/room/lamp.webp" alt="مصباح مكتب" style="left:8.014%;top:34.857%;width:20.993%;height:39.745%" data-obj="lamp" data-tip="نغيّر جو الأوضة؟">
+        <img class="rl rl-phone" src="assets/room/phone.webp" alt="تليفون أحمر قديم" style="left:2.572%;top:72.795%;width:18.720%;height:20.510%" data-obj="phone" data-tip="عندك فكرة؟ كلّمني" data-go="contact">
+        <img class="rl rl-cup" src="assets/room/cup.webp" alt="كوب قهوة" style="left:28.289%;top:75.133%;width:9.809%;height:13.709%" data-obj="cup" data-tip="القهوة رقم كام النهارده؟">
+        <img class="rl rl-man" src="assets/room/man.webp" alt="مصطفى" style="left:34.988%;top:14.665%;width:56.818%;height:85.335%">
+        <img class="rl rl-head" src="assets/room/head.webp" alt="مصطفى" style="left:46.651%;top:14.665%;width:28.469%;height:36.132%" data-obj="head" data-tip="أهلاً بيك">
+        <div class="rm-sky" aria-hidden="true"><i class="cl c1"></i><i class="cl c2"></i><i class="cl c3"></i></div>
+        <div class="rm-steam" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="rm-dust" aria-hidden="true"></div>
+        <div class="rm-glow" aria-hidden="true"></div>
+        <div class="rm-night" aria-hidden="true"></div>
+        <div class="rm-tip" id="roomTip" role="status" aria-live="polite"><span></span></div>
+        <i class="rm-dot" id="roomDot" aria-hidden="true"></i>
+              </div>
+      <div class="rm-ui">
+        <div class="rm-title">
+                  <h1>ببني منتجات <span>كاملة،</span><br>من الفكرة للرابط.</h1>
+                  <p>مصطفى مدحت، مهندس برمجيات من القاهرة.</p>
+                </div>
+        <nav class="rm-keys" aria-label="عناصر الأوضة">
+        <button type="button" data-go="works">أعمالي</button><button type="button" data-go="about">عني</button><button type="button" data-go="approach">طريقة الشغل</button><button type="button" data-go="stack">الأدوات</button><button type="button" data-go="contact">تواصل</button><button type="button" id="modeBtn" aria-pressed="false">نغيّر جو الأوضة</button>
+      </nav>
       </div>
     </div>
-
-
-    <div class="hero-top">
-      <p class="kicker"><span class="dot"></span> مهندس برمجيات · القاهرة</p>
-      <h1>ببني منتجات <span class="marker">كاملة<svg viewBox="0 0 200 18" preserveAspectRatio="none" aria-hidden="true"><path d="M3 13c34-7 72-10 110-8 26 1 52 4 84 8" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg></span>، من الفكرة للرابط.</h1>
-      <p class="hero-lede">أنا <strong>مصطفى مدحت</strong>، طالب IT سنة تانية. بكتب الواجهة والباك اند وقاعدة البيانات، وبطلّع الشغل منشور على النت، مش على الجهاز بس.</p>
-      <div class="hero-cta">
-        <a class="btn btn-primary" href="#works">شوف المشاريع
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </a>
-        <a class="btn btn-ghost" href="#contact">كلمني</a>
-      </div>
-      <p class="hint" id="hint">دوس على أي عنصر في الأوضة</p>
-    </div>
-  </div>
   </section>
   <section class="scene-view" id="scene-works" aria-label="أعمال مختارة">
     <div class="sv-bg" style="background-image:url(assets/scene-works.webp)"></div>
@@ -459,5 +422,6 @@
       </button>
       <input class="sp-range" id="volSlider" type="range" min="0" max="100" value="70" aria-label="مستوى الصوت">
     </div>
+<script src="assets/room.js?v=9" defer></script>
 </body>
 </html>

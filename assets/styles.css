@@ -754,3 +754,8 @@ html[data-theme="light"] .scene-shade{background:linear-gradient(to top,rgba(250
 .hero-top .btn-ghost{border-color:rgba(255,255,255,.5);color:#fff}
 html[data-theme="light"] .hero-top .btn-ghost{border-color:rgba(0,0,0,.28);color:#14110f}
 .hero-hint,.hero-top .hint{font-size:13px;opacity:.85}
+body.scene-open .sound-pill{opacity:0;pointer-events:none}
+@media (max-width:760px){
+  .sv-bg::after{background:linear-gradient(to top,rgba(6,6,6,.94) 0%,rgba(6,6,6,.7) 50%,rgba(6,6,6,.25) 100%)}
+  html[data-theme="light"] .sv-bg::after{background:linear-gradient(to top,rgba(250,247,242,.95) 0%,rgba(250,247,242,.72) 50%,rgba(250,247,242,.28) 100%)}
+}
