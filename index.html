@@ -1,0 +1,557 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>مصطفى مدحت — مهندس برمجيات</title>
+<meta name="description" content="مصطفى مدحت، مهندس برمجيات من القاهرة. ببني منتجات كاملة: واجهة، باك اند، وداتا — بـ .NET وAngular وFlutter.">
+<meta name="theme-color" content="#f6f1e8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#100e0c" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:title" content="مصطفى مدحت — مهندس برمجيات">
+<meta property="og:description" content="ببني منتجات كاملة، من الفكرة للرابط. مشاريع ويب وموبايل وسطح مكتب.">
+<meta property="og:locale" content="ar_EG">
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+<div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+<header class="dock" id="dock">
+  <a class="dock-me" href="#top" aria-label="مصطفى مدحت — للأعلى">
+    <svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect x="1.5" y="1.5" width="29" height="29" rx="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 22V11l7 7 7-7v11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <span class="dock-name">مصطفى مدحت</span>
+  </a>
+  <nav class="dock-nav" aria-label="التنقل الرئيسي">
+    <a href="#works" data-nav="works">المشاريع</a>
+    <a href="#approach" data-nav="approach">طريقة الشغل</a>
+    <a href="#about" data-nav="about">عني</a>
+    <a href="#stack" data-nav="stack">الأدوات</a>
+    <a href="#contact" data-nav="contact">تواصل</a>
+  </nav>
+  <div class="dock-tools">
+    <button class="icon-btn" id="soundBtn" type="button" aria-pressed="false" aria-label="تشغيل الصوت المحيط" title="صوت">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.2L12 5.6v12.8L7.2 14.5H4z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path class="wave" d="M15.4 9.2a4 4 0 0 1 0 5.6M18 6.8a7.6 7.6 0 0 1 0 10.4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+    </button>
+    <button class="icon-btn" id="themeBtn" type="button" aria-label="تبديل الوضع الليلي" title="الوضع">
+      <svg class="ico-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M18.7 5.3l-1.6 1.6M6.9 17.1l-1.6 1.6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+      <svg class="ico-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.4A8.2 8.2 0 0 1 9.6 4a8.4 8.4 0 1 0 10.4 10.4z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+    </button>
+    <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mobileMenu" aria-label="القائمة">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+  <div class="mobile-menu" id="mobileMenu" hidden>
+    <a href="#works">المشاريع</a>
+    <a href="#approach">طريقة الشغل</a>
+    <a href="#about">عني</a>
+    <a href="#stack">الأدوات</a>
+    <a href="#contact">تواصل</a>
+  </div>
+</header>
+
+<main id="top">
+  <!-- ============================ hero -->
+  <section class="hero" id="home">
+    <div class="hero-bg" aria-hidden="true">
+      <div class="hero-glow"></div>
+      <div class="hero-grid"></div>
+    </div>
+
+    <div class="hero-top">
+      <p class="kicker reveal"><span class="dot"></span> مهندس برمجيات · القاهرة</p>
+      <h1 class="reveal" style="--d:.05s">ببني منتجات <span class="marker">كاملة<svg viewBox="0 0 200 18" preserveAspectRatio="none" aria-hidden="true"><path d="M3 13c34-7 72-10 110-8 26 1 52 4 84 8" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg></span>، من الفكرة للرابط.</h1>
+      <p class="hero-lede reveal" style="--d:.1s">
+        أنا <strong>مصطفى مدحت</strong>، طالب IT سنة تانية. بكتب الواجهة والباك اند وقاعدة البيانات،
+        وبطلّع الشغل منشور على النت، مش على الجهاز بس.
+      </p>
+      <div class="hero-cta reveal" style="--d:.15s">
+        <a class="btn btn-primary" href="#works">شوف المشاريع
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a class="btn btn-ghost" href="#contact">كلمني</a>
+      </div>
+    </div>
+
+    <div class="stage-wrap reveal" style="--d:.2s">
+      <div class="stage" id="stage">
+        <p class="hint" id="hint">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3l14 8-6 1.6L10 19z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+          دوس على أي حاجة في الأوضة
+        </p>
+        <div class="bubble" id="bubble" role="status" aria-live="polite"></div>
+
+        <svg id="room" viewBox="0 0 1200 620" role="img" aria-label="أوضة شغل مرسومة: مكتب، تليفون أحمر قديم، شاشة، لمبة، نبات، ومصطفى قاعد ورا المكتب">
+          <defs>
+            <linearGradient id="lampCone" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#ffffff" stop-opacity=".18"/>
+              <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+            </linearGradient>
+            <linearGradient id="screenGlow" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#e11d1d" stop-opacity=".18"/>
+              <stop offset="1" stop-color="#e11d1d" stop-opacity="0"/>
+            </linearGradient>
+          </defs>
+
+          <rect width="1200" height="620" fill="#0a0a0a"/>
+          <g stroke="#141414" stroke-width="1"><path d="M200 0v520M400 0v520M600 0v520M800 0v520M1000 0v520"/></g>
+          <rect y="520" width="1200" height="100" fill="#050505"/>
+          <path d="M0 520h1200" stroke="#1c1c1c" stroke-width="2"/>
+
+          <g class="hit" data-react="window" data-bx="16" data-by="30" tabindex="0" role="button" aria-label="الشباك">
+            <rect x="58" y="66" width="244" height="204" rx="12" fill="#0d0d0d" stroke="#262626" stroke-width="6"/>
+            <rect x="72" y="80" width="216" height="176" fill="#040404"/>
+            <g class="city">
+              <path d="M72 256v-58h22v-26h20v40h26v-62h24v62h30v-34h26v34h30v-48h26v48h32v-22h20v66z" fill="#161616"/>
+              <g fill="#f4f2ef" opacity=".55">
+                <rect x="84" y="212" width="6" height="8"/><rect x="104" y="228" width="6" height="8"/>
+                <rect x="140" y="168" width="6" height="8"/><rect x="152" y="196" width="6" height="8"/>
+                <rect x="196" y="150" width="6" height="8"/><rect x="212" y="182" width="6" height="8"/>
+                <rect x="248" y="196" width="6" height="8"/>
+              </g>
+              <rect x="176" y="204" width="6" height="8" fill="#e11d1d" opacity=".9"/>
+              <rect x="230" y="228" width="6" height="8" fill="#e11d1d" opacity=".7"/>
+            </g>
+            <path d="M180 80v176M72 168h216" stroke="#262626" stroke-width="5"/>
+            <rect x="58" y="270" width="244" height="8" rx="4" fill="#161616"/>
+          </g>
+
+          <g>
+            <rect x="352" y="70" width="150" height="196" rx="6" fill="#e11d1d"/>
+            <text x="427" y="132" fill="#ffffff" font-family="'JetBrains Mono',monospace" font-size="21" letter-spacing="2" text-anchor="middle">MOSTAFA</text>
+            <text x="427" y="160" fill="#ffffff" font-family="'JetBrains Mono',monospace" font-size="11" letter-spacing="3" text-anchor="middle" opacity=".85">PORTFOLIO</text>
+            <path d="M372 182h110" stroke="#ffffff" stroke-width="2" opacity=".6"/>
+            <text x="427" y="214" fill="#ffffff" font-family="'JetBrains Mono',monospace" font-size="13" letter-spacing="3" text-anchor="middle">2026</text>
+          </g>
+
+          <g>
+            <rect x="548" y="150" width="210" height="7" rx="3" fill="#1e1e1e"/>
+            <rect x="566" y="106" width="14" height="44" rx="2" fill="#2a2a2a"/>
+            <rect x="584" y="96" width="12" height="54" rx="2" fill="#e11d1d"/>
+            <rect x="600" y="112" width="16" height="38" rx="2" fill="#333333"/>
+            <rect x="620" y="102" width="11" height="48" rx="2" fill="#d9d5d0" opacity=".8"/>
+            <rect x="700" y="118" width="30" height="32" rx="4" fill="#242424" stroke="#333333"/>
+            <circle cx="715" cy="134" r="7" fill="none" stroke="#555555" stroke-width="2"/>
+          </g>
+
+          <g class="chair">
+            <rect x="392" y="298" width="176" height="150" rx="28" fill="#101010" stroke="#1e1e1e" stroke-width="2"/>
+            <rect x="404" y="316" width="152" height="12" rx="6" fill="#1a1a1a"/>
+          </g>
+
+          <g class="hit" data-react="him" data-bx="38" data-by="34" tabindex="0" role="button" aria-label="مصطفى">
+            <path d="M398 434c0-58 36-92 82-92s82 34 82 92z" fill="#1a1a1a"/>
+            <path d="M462 372c8 8 28 8 36 0l-6-18h-24z" fill="#e8e4de"/>
+            <path d="M470 352h20v18h-20z" fill="#e8e4de"/>
+            <g class="head">
+              <ellipse cx="480" cy="300" rx="43" ry="47" fill="#efebe4"/>
+              <path d="M437 296c0-30 19-48 43-48s43 18 43 48c-8-14-20-20-43-20s-35 6-43 20z" fill="#141414"/>
+              <path d="M437 296c-2 22 4 40 14 48-6-18-8-32-6-48z" fill="#141414"/>
+              <path d="M523 296c2 22-4 40-14 48 6-18 8-32 6-48z" fill="#141414"/>
+              <g fill="none" stroke="#e11d1d" stroke-width="2.6"><circle cx="464" cy="300" r="11"/><circle cx="497" cy="300" r="11"/><path d="M475 300h11"/></g>
+              <g fill="#141414"><ellipse cx="464" cy="300" rx="2.6" ry="3.4"/><ellipse cx="497" cy="300" rx="2.6" ry="3.4"/></g>
+              <path d="M470 322c5 6 15 6 20 0" fill="none" stroke="#141414" stroke-width="2.6" stroke-linecap="round"/>
+              <path d="M431 258c14-22 84-22 98 0" fill="none" stroke="#e11d1d" stroke-width="6" stroke-linecap="round"/>
+              <rect x="420" y="292" width="15" height="26" rx="7" fill="#e11d1d"/>
+              <rect x="526" y="292" width="15" height="26" rx="7" fill="#e11d1d"/>
+            </g>
+            <g class="arm">
+              <rect x="360" y="404" width="78" height="22" rx="11" fill="#1a1a1a"/>
+              <circle cx="364" cy="415" r="11" fill="#e8e4de"/>
+            </g>
+          </g>
+
+          <g>
+            <rect x="112" y="430" width="976" height="17" rx="5" fill="#161616" stroke="#242424" stroke-width="1.5"/>
+            <rect x="170" y="447" width="14" height="112" fill="#111111"/>
+            <rect x="1016" y="447" width="14" height="112" fill="#111111"/>
+          </g>
+
+          <g class="hit" data-react="monitor" data-bx="62" data-by="24" tabindex="0" role="button" aria-label="الشاشة">
+            <rect x="692" y="392" width="52" height="38" fill="#141414"/>
+            <rect x="648" y="426" width="140" height="9" rx="4" fill="#141414"/>
+            <rect x="596" y="230" width="292" height="170" rx="14" fill="#0f0f0f" stroke="#2a2a2a" stroke-width="3"/>
+            <rect x="608" y="242" width="268" height="146" rx="8" fill="#050505"/>
+            <rect x="608" y="242" width="268" height="146" rx="8" fill="url(#screenGlow)"/>
+            <g class="screen-ui">
+              <circle cx="624" cy="258" r="4" fill="#e11d1d"/>
+              <circle cx="638" cy="258" r="4" fill="#3a3a3a"/>
+              <circle cx="652" cy="258" r="4" fill="#3a3a3a"/>
+              <rect class="code-line" x="622" y="278" width="86" height="7" rx="3.5" fill="#d9d5d0" opacity=".75"/>
+              <rect class="code-line" x="718" y="278" width="46" height="7" rx="3.5" fill="#e11d1d" opacity=".9"/>
+              <rect class="code-line" x="622" y="296" width="52" height="7" rx="3.5" fill="#e11d1d" opacity=".9"/>
+              <rect class="code-line" x="684" y="296" width="96" height="7" rx="3.5" fill="#4a4a4a"/>
+              <rect class="code-line" x="622" y="314" width="120" height="7" rx="3.5" fill="#d9d5d0" opacity=".45"/>
+              <rect class="code-line" x="622" y="332" width="70" height="7" rx="3.5" fill="#4a4a4a"/>
+              <rect class="code-line" x="622" y="356" width="160" height="10" rx="5" fill="#e11d1d" opacity=".22"/>
+            </g>
+          </g>
+
+          <g class="hit" data-react="phone" data-bx="21" data-by="46" tabindex="0" role="button" aria-label="التليفون الأحمر">
+            <path d="M188 430l10-62c1-8 7-12 15-12h116c8 0 14 4 15 12l10 62z" fill="#e11d1d"/>
+            <g class="dial">
+              <circle cx="271" cy="394" r="33" fill="#0d0d0d" stroke="#f4f2ef" stroke-width="2.4"/>
+              <g fill="#f4f2ef">
+                <circle cx="271" cy="372" r="3.2"/><circle cx="282" cy="375" r="3.2"/><circle cx="290" cy="384" r="3.2"/>
+                <circle cx="293" cy="395" r="3.2"/><circle cx="290" cy="406" r="3.2"/><circle cx="282" cy="414" r="3.2"/>
+                <circle cx="271" cy="417" r="3.2"/><circle cx="260" cy="414" r="3.2"/><circle cx="252" cy="406" r="3.2"/>
+                <circle cx="249" cy="395" r="3.2"/><circle cx="252" cy="384" r="3.2"/><circle cx="260" cy="375" r="3.2"/>
+              </g>
+              <circle cx="271" cy="394" r="8" fill="#e11d1d"/>
+            </g>
+            <path d="M356 428c22 0 30 10 26 22" fill="none" stroke="#e11d1d" stroke-width="3" opacity=".7"/>
+            <g class="hs">
+              <rect x="184" y="330" width="174" height="23" rx="11.5" fill="#e11d1d"/>
+              <circle cx="192" cy="342" r="13" fill="#c4161a"/>
+              <circle cx="350" cy="342" r="13" fill="#c4161a"/>
+            </g>
+            <g class="rings" fill="none" stroke="#e11d1d" stroke-width="3" stroke-linecap="round" opacity="0">
+              <path d="M366 318c10 10 10 26 0 36"/>
+              <path d="M382 306c16 16 16 44 0 60"/>
+              <path d="M398 296c22 22 22 60 0 82"/>
+            </g>
+          </g>
+
+          <g class="hit" data-react="cup" data-bx="49" data-by="52" tabindex="0" role="button" aria-label="فنجان القهوة">
+            <path d="M558 396h38v30a10 10 0 0 1-10 10h-18a10 10 0 0 1-10-10z" fill="#efebe4"/>
+            <path d="M596 402h7a8 8 0 0 1 0 16h-7" fill="none" stroke="#efebe4" stroke-width="3.5"/>
+            <g class="steam" fill="none" stroke="#efebe4" stroke-width="2.4" opacity=".45" stroke-linecap="round">
+              <path d="M567 388c-5-7 5-10 0-17"/>
+              <path d="M580 388c-5-7 5-10 0-17"/>
+            </g>
+          </g>
+
+          <g class="hit" data-react="papers" data-bx="74" data-by="58" tabindex="0" role="button" aria-label="أوراق">
+            <g class="papers">
+              <rect x="876" y="404" width="86" height="26" rx="3" fill="#c9c5be" transform="rotate(-4 919 417)"/>
+              <rect x="880" y="400" width="86" height="26" rx="3" fill="#e3dfd8" transform="rotate(2 923 413)"/>
+              <rect x="884" y="396" width="86" height="26" rx="3" fill="#f4f2ef"/>
+              <g stroke="#b8b3ab" stroke-width="2"><path d="M894 404h58M894 410h44"/></g>
+            </g>
+          </g>
+
+          <g class="hit" data-react="plant" data-bx="87" data-by="60" tabindex="0" role="button" aria-label="النبات">
+            <g class="leaves">
+              <path d="M1072 470c-26-4-42-24-42-48 24 4 40 22 42 48z" fill="#d9d5d0" opacity=".9"/>
+              <path d="M1072 470c24-6 38-26 38-50-24 6-38 24-38 50z" fill="#efebe4" opacity=".85"/>
+              <path d="M1072 452c-14-18-14-40-2-56 12 16 12 40 2 56z" fill="#bdb8b0" opacity=".9"/>
+              <path d="M1072 470c8-22 26-34 46-34-6 22-24 34-46 34z" fill="#c9c5be" opacity=".8"/>
+            </g>
+            <path d="M1044 470h56l-7 50h-42z" fill="#161616" stroke="#282828" stroke-width="2"/>
+            <path d="M1044 470h56l-2 12h-52z" fill="#222222"/>
+          </g>
+
+          <g class="hit" data-react="lamp" data-bx="79" data-by="36" tabindex="0" role="button" aria-label="اللمبة">
+            <ellipse cx="986" cy="430" rx="26" ry="8" fill="#141414"/>
+            <path d="M986 426c0-42-6-72-24-92" fill="none" stroke="#2a2a2a" stroke-width="7" stroke-linecap="round"/>
+            <path d="M962 334l-42 16 24 40 40-20z" fill="#161616" stroke="#2a2a2a" stroke-width="2"/>
+            <circle cx="936" cy="366" r="9" fill="#e11d1d"/>
+            <polygon class="cone" points="936,374 830,432 1046,432" fill="url(#lampCone)" opacity=".06"/>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ ticker -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track" id="tickerTrack">
+      <span>C#</span><i>·</i><span>ASP.NET Core</span><i>·</i><span>Angular</span><i>·</i><span>SQL Server</span><i>·</i><span>Flutter</span><i>·</i><span>Three.js</span><i>·</i><span>WPF</span><i>·</i><span>Python</span><i>·</i><span>PostgreSQL</span><i>·</i><span>Cloudflare</span><i>·</i><span>Vercel</span><i>·</i>
+    </div>
+  </div>
+
+  <!-- ============================ works -->
+  <section class="section works" id="works">
+    <div class="wrap">
+      <header class="sec-head reveal">
+        <p class="label"><span class="mono">01</span> أعمال مختارة</p>
+        <h2>شغل خلص ونزل النت</h2>
+        <p class="sec-lede">مشاريع بفتحها من المتصفح زي أي حد تاني. كل واحدة ليها تفاصيلها وطريقة بنائها.</p>
+      </header>
+
+      <div class="featured">
+        <article class="fcard reveal" data-project="rewind">
+          <div class="fcard-visual v-rewind">
+            <div class="v-rewind-scene" aria-hidden="true">
+              <div class="shelf"><span></span><span></span><span></span><span></span><span></span></div>
+              <div class="shelf"><span></span><span></span><span></span><span></span><span></span></div>
+              <div class="shelf"><span></span><span></span><span></span><span></span><span></span></div>
+              <p class="v-neon">REWIND</p>
+            </div>
+          </div>
+          <div class="fcard-body">
+            <div class="fcard-top"><span class="mono num">01</span><span class="tag">تجربة 3D</span></div>
+            <h3>Rewind Video</h3>
+            <p>محل فيديو قديم مبني بالكامل جوه المتصفح بـ Three.js. حوالي ٢٩٠٠ شريط، كاميرا بتلف بالسكرول،
+              وكل شريط تقدر تمسكه وتقرأ بياناته. مفيش أي صورة أو موديل خارجي، كله متولّد بالكود.</p>
+            <ul class="chips"><li>Three.js</li><li>JavaScript</li><li>Vercel</li></ul>
+            <div class="fcard-actions">
+              <button class="btn btn-small" data-open="rewind" type="button">التفاصيل</button>
+              <a class="link-out" href="https://rewind-video-3d.vercel.app/" target="_blank" rel="noopener">افتح الموقع
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16L16 8M16 8H9M16 8v7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="fcard flip reveal" data-project="bacaloria">
+          <div class="fcard-visual v-lms">
+            <div class="v-lms-scene" aria-hidden="true">
+              <aside></aside>
+              <div class="v-lms-main">
+                <div class="v-bar"></div>
+                <div class="v-cards"><i></i><i></i><i></i></div>
+                <div class="v-chart"><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div>
+                <div class="v-rows"><u></u><u></u><u></u></div>
+              </div>
+            </div>
+          </div>
+          <div class="fcard-body">
+            <div class="fcard-top"><span class="mono num">02</span><span class="tag">منصة كاملة</span></div>
+            <h3>Bacaloria Online</h3>
+            <p>منصة تعليمية عربية شغالة على النت: كورسات، مدرسين، بث مباشر، محافظ، ولوحات تحكم لخمس أدوار —
+              طالب ومدرس ومساعد ودعم وأدمن. الواجهة Angular والباك اند ASP.NET Core وقاعدة بيانات SQL Server.</p>
+            <ul class="chips"><li>Angular</li><li>ASP.NET Core</li><li>SQL Server</li></ul>
+            <div class="fcard-actions">
+              <button class="btn btn-small" data-open="bacaloria" type="button">التفاصيل</button>
+              <a class="link-out" href="https://bacaloria-online.com/" target="_blank" rel="noopener">افتح الموقع
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16L16 8M16 8H9M16 8v7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="fcard reveal" data-project="robinsons">
+          <div class="fcard-visual v-tree">
+            <div class="v-tree-scene" aria-hidden="true">
+              <svg viewBox="0 0 300 200">
+                <g stroke="currentColor" stroke-width="1.4" fill="none" opacity=".35"><path d="M150 52v22M150 74h-58v22M150 74h58v22M92 96h-28v20M92 96h28v20M208 96h-28v20M208 96h28v20"/></g>
+                <g><circle cx="150" cy="42" r="16" class="n-a"/><circle cx="92" cy="96" r="12" class="n-b"/><circle cx="208" cy="96" r="12" class="n-b"/><circle cx="64" cy="116" r="9" class="n-c"/><circle cx="120" cy="116" r="9" class="n-c"/><circle cx="180" cy="116" r="9" class="n-c"/><circle cx="236" cy="116" r="9" class="n-c"/></g>
+              </svg>
+            </div>
+          </div>
+          <div class="fcard-body">
+            <div class="fcard-top"><span class="mono num">03</span><span class="tag">موقع تفاعلي</span></div>
+            <h3>عيلة روبنسون</h3>
+            <p>موقع بثلاث لغات (عربي ويوناني وإنجليزي) فيه شخصيات العيلة على سلم، وكل شخصية بتفتح صفحتها
+              بمصطلح القرابة باليوناني. شغال أوفلاين كـ PWA، وبيمشي على الموبايل قبل الديسكتوب.</p>
+            <ul class="chips"><li>JavaScript</li><li>PWA</li><li>GitHub Pages</li></ul>
+            <div class="fcard-actions">
+              <button class="btn btn-small" data-open="robinsons" type="button">التفاصيل</button>
+              <a class="link-out" href="https://mostafamedhat19.github.io/robinsons-family-tree/" target="_blank" rel="noopener">افتح الموقع
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16L16 8M16 8H9M16 8v7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="all-head reveal">
+        <p class="label"><span class="mono">02</span> الباقي</p>
+        <h3>كل المشاريع</h3>
+      </div>
+      <ul class="plist" id="plist">
+        <li class="reveal">
+          <a href="https://greek-family-tree-mostafamedhat19s-projects.vercel.app/" target="_blank" rel="noopener">
+            <span class="p-name">Greek Family Tree</span>
+            <span class="p-desc">٢٠ شخصية على خلفية معبد يوناني، وكل شخصية ليها صفحتها ومصطلح القرابة.</span>
+            <span class="p-tag">ويب</span>
+            <svg class="p-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16L16 8M16 8H9M16 8v7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </li>
+        <li class="reveal">
+          <a href="https://mostafamedhat19.github.io/EyeTracking/" target="_blank" rel="noopener">
+            <span class="p-name">Eye Voice</span>
+            <span class="p-desc">مشروع مساعد للتواصل، مفتوح المصدر على GitHub Pages.</span>
+            <span class="p-tag">مفتوح المصدر</span>
+            <svg class="p-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16L16 8M16 8H9M16 8v7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </li>
+        <li class="reveal">
+          <a href="https://cashier-admin.vercel.app/" target="_blank" rel="noopener">
+            <span class="p-name">نظام الكاشير</span>
+            <span class="p-desc">نظام نقاط بيع وإدارة متجر، بلوحة تحكم وتقارير.</span>
+            <span class="p-tag">نظام</span>
+            <svg class="p-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16L16 8M16 8H9M16 8v7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </li>
+        <li class="reveal">
+          <a href="https://more-in-academy.vercel.app/" target="_blank" rel="noopener">
+            <span class="p-name">أكاديمية السباحة</span>
+            <span class="p-desc">متابعة التدريب والحضور والنجوم والمكافآت للاعبين.</span>
+            <span class="p-tag">ويب</span>
+            <svg class="p-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16L16 8M16 8H9M16 8v7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </li>
+        <li class="reveal">
+          <a href="https://telegram-live-lms-mvp.pages.dev" target="_blank" rel="noopener">
+            <span class="p-name">منصة بث مباشر</span>
+            <span class="p-desc">نموذج لمنصة تعليمية بتبث المحاضرات عبر تليجرام، بأدوار مدرس وطالب وأدمن.</span>
+            <span class="p-tag">نموذج</span>
+            <svg class="p-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16L16 8M16 8H9M16 8v7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </li>
+        <li class="reveal">
+          <a href="https://da7ee7.bacaloria-lms-preview.pages.dev" target="_blank" rel="noopener">
+            <span class="p-name">أرشيف الدحيح</span>
+            <span class="p-desc">تجربة تصميم لموقع جمهور الدحيح: حلقات وسلاسل وسكيتشات وكويزات.</span>
+            <span class="p-tag">تجربة تصميم</span>
+            <svg class="p-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16L16 8M16 8H9M16 8v7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </li>
+        <li class="reveal">
+          <a href="https://mohamedsameh.vercel.app/" target="_blank" rel="noopener">
+            <span class="p-name">موقع عيادة علاج طبيعي</span>
+            <span class="p-desc">موقع لعميل: خدمات وكورسات وحجز جلسات، مع مقدمة ثلاثية الأبعاد.</span>
+            <span class="p-tag">شغل لعميل</span>
+            <svg class="p-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16L16 8M16 8H9M16 8v7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </li>
+        <li class="reveal">
+          <div class="p-private">
+            <span class="p-name">Fruittrack</span>
+            <span class="p-desc">تطبيق سطح مكتب بالعربي لعميل: توريدات، أرباح وخسائر، كشوف حساب، وتقارير إنتاج — ١٢ شاشة.</span>
+            <span class="p-tag">WPF · خاص</span>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============================ approach -->
+  <section class="section approach" id="approach">
+    <div class="wrap">
+      <header class="sec-head reveal">
+        <p class="label"><span class="mono">03</span> طريقة الشغل</p>
+        <h2>من الفكرة للإطلاق</h2>
+      </header>
+      <ol class="steps">
+        <li class="reveal">
+          <span class="mono step-n">01</span>
+          <h3>نفهم الفكرة</h3>
+          <p>أسأل عن اللي محتاجه فعلاً ومين اللي هيستخدمه، وأطلع بصورة واضحة للشكل اللي المفروض نوصل له.</p>
+        </li>
+        <li class="reveal">
+          <span class="mono step-n">02</span>
+          <h3>نرسم الخطة</h3>
+          <p>أقسّم الشغل لمراحل، وأحدد الداتا والصلاحيات والواجهات قبل ما أكتب أول سطر كود.</p>
+        </li>
+        <li class="reveal">
+          <span class="mono step-n">03</span>
+          <h3>أنفّذ وأنشر</h3>
+          <p>ببني وأختبر على الموبايل والديسكتوب، وبسلّم رابط شغال بيتحدّث، مش سكرين شوت.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============================ about -->
+  <section class="section about" id="about">
+    <div class="wrap about-grid">
+      <div class="about-copy reveal">
+        <p class="label"><span class="mono">04</span> عني</p>
+        <h2>طالب، بس الشغل اللي بسلّمه شغل شغل.</h2>
+        <p>أنا مصطفى مدحت، ١٩ سنة، طالب تكنولوجيا معلومات سنة تانية في القاهرة. بدأت بالكود من بدري،
+          ودلوقتي بستخدمه في مشاريع حقيقية: منصة تعليمية شغالة، موقع لعميل، وتجارب 3D على النت.</p>
+        <p>بشتغل بـ <strong>.NET</strong> و<strong>Angular</strong> كخط أساسي، و<strong>Flutter</strong> للموبايل،
+          و<strong>WPF</strong> لسطح المكتب. اللي يهمني إن الحاجة تطلع مظبوطة على الموبايل، سريعة،
+          وإن اللي بيستخدمها يفهمها من غير شرح.</p>
+        <p>بحب التفاصيل الصغيرة: الحركة، الحالة الفاضية، رسالة الخطأ. دي الحاجات اللي بتفرّق بين مشروع
+          بيشتغل ومشروع الناس بتحب تستخدمه.</p>
+        <div class="about-cta">
+          <a class="link-out" href="https://github.com/MostafaMedhat19" target="_blank" rel="noopener">شوف الكود على GitHub
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16L16 8M16 8H9M16 8v7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </div>
+      <aside class="facts reveal" aria-label="بيانات سريعة">
+        <dl>
+          <div><dt>الدور</dt><dd>مهندس برمجيات متكامل</dd></div>
+          <div><dt>المكان</dt><dd>القاهرة، مصر</dd></div>
+          <div><dt>الدراسة</dt><dd>تكنولوجيا معلومات — سنة تانية</dd></div>
+          <div><dt>ببني</dt><dd>ويب · موبايل · سطح مكتب</dd></div>
+          <div><dt>الأساس</dt><dd>C# · .NET · Angular</dd></div>
+          <div><dt>متاح</dt><dd>شغل عن بُعد · مشاريع</dd></div>
+        </dl>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ============================ stack -->
+  <section class="section stack" id="stack">
+    <div class="wrap">
+      <header class="sec-head reveal">
+        <p class="label"><span class="mono">05</span> الأدوات</p>
+        <h2>اللي ببني بيه</h2>
+      </header>
+      <div class="stack-grid">
+        <div class="stack-col reveal">
+          <h3>الواجهة</h3>
+          <ul><li>Angular</li><li>React</li><li>TypeScript</li><li>JavaScript</li><li>HTML</li><li>CSS</li><li>Tailwind</li><li>Three.js</li></ul>
+        </div>
+        <div class="stack-col reveal">
+          <h3>الباك اند</h3>
+          <ul><li>C#</li><li>.NET</li><li>ASP.NET Core</li><li>Entity Framework</li><li>REST API</li><li>Python</li></ul>
+        </div>
+        <div class="stack-col reveal">
+          <h3>الداتا</h3>
+          <ul><li>SQL Server</li><li>PostgreSQL</li><li>نمذجة بيانات</li><li>استعلامات</li></ul>
+        </div>
+        <div class="stack-col reveal">
+          <h3>التطبيقات</h3>
+          <ul><li>Flutter</li><li>Dart</li><li>WPF</li><li>PySide6</li></ul>
+        </div>
+        <div class="stack-col reveal">
+          <h3>النشر والأدوات</h3>
+          <ul><li>Vercel</li><li>Cloudflare</li><li>GitHub Actions</li><li>Git</li><li>Docker</li><li>Postman</li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ contact -->
+  <section class="section contact" id="contact">
+    <div class="wrap">
+      <div class="contact-card reveal">
+        <p class="label"><span class="mono">06</span> تواصل</p>
+        <h2>عندك فكرة تستاهل تتبني صح؟</h2>
+        <p class="contact-lede">ابعتلي نبذة قصيرة عن المشكلة أو الفكرة، وأنا برد عليك بخطوة واضحة نبدأ منها.</p>
+        <div class="contact-actions">
+          <a class="btn btn-primary" href="https://api.whatsapp.com/send/?username=mustvafa_medhat&amp;type=username" target="_blank" rel="noopener">كلمني على واتساب</a>
+          <a class="btn btn-ghost" href="mailto:mostafamedhat577@gmail.com">ابعت إيميل</a>
+          <a class="btn btn-ghost" href="https://github.com/MostafaMedhat19" target="_blank" rel="noopener">GitHub</a>
+        </div>
+        <p class="contact-note mono">القاهرة · متاح للشغل عن بُعد</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <p>© <span id="year">2026</span> مصطفى مدحت</p>
+    <p class="footer-links">
+      <a href="https://mostafa-portfolio-nine.vercel.app/" target="_blank" rel="noopener">النسخة القديمة</a>
+      <a href="#top">فوق ↑</a>
+    </p>
+  </div>
+</footer>
+
+<!-- ============================ modal -->
+<div class="modal" id="modal" hidden>
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-close" type="button" data-close aria-label="إغلاق">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+    </button>
+    <div class="modal-body" id="modalBody"></div>
+  </div>
+</div>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
