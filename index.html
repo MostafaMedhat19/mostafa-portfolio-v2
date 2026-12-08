@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="assets/styles.css?v=7">
+<link rel="stylesheet" href="assets/styles.css?v=8">
 </head>
 <body>
 <div class="grain" aria-hidden="true"></div>
@@ -83,190 +83,25 @@
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3l14 8-6 1.6L10 19z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
           دوس على أي حاجة في الأوضة
         </p>
-        <div class="bubble" id="bubble" role="status" aria-live="polite"></div>
-
-        <svg id="room" viewBox="0 0 1200 620" role="img" aria-label="أوضة شغل مرسومة: مكتب، تليفون أحمر قديم، شاشة، لمبة، نبات، ومصطفى قاعد ورا المكتب">
-          <defs>
-            <linearGradient id="lampCone" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0" stop-color="#ffffff" stop-opacity=".18"/>
-              <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
-            </linearGradient>
-            <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0" stop-color="#161616"/>
-              <stop offset=".7" stop-color="#0c0c0c"/>
-              <stop offset="1" stop-color="#0a0a0a"/>
-            </linearGradient>
-            <radialGradient id="lampGlow" cx=".5" cy=".5" r=".5">
-              <stop offset="0" stop-color="#ffd9a8" stop-opacity=".22"/>
-              <stop offset="1" stop-color="#ffd9a8" stop-opacity="0"/>
-            </radialGradient>
-            <linearGradient id="screenGlow" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0" stop-color="#e11d1d" stop-opacity=".18"/>
-              <stop offset="1" stop-color="#e11d1d" stop-opacity="0"/>
-            </linearGradient>
-          </defs>
-
-          <rect width="1200" height="620" fill="url(#wall)"/>
-          <ellipse cx="940" cy="330" rx="230" ry="200" fill="url(#lampGlow)"/>
-          <g stroke="#141414" stroke-width="1"><path d="M200 0v520M400 0v520M600 0v520M800 0v520M1000 0v520"/></g>
-          <rect y="520" width="1200" height="100" fill="#050505"/>
-          <path d="M0 520h1200" stroke="#1c1c1c" stroke-width="2"/>
-
-          <g class="hit" data-react="window" data-bx="16" data-by="30" tabindex="0" role="button" aria-label="الشباك">
-            <rect x="58" y="66" width="244" height="204" rx="12" fill="#0d0d0d" stroke="#262626" stroke-width="6"/>
-            <rect x="72" y="80" width="216" height="176" fill="#040404"/>
-            <g class="city">
-              <path d="M72 256v-58h22v-26h20v40h26v-62h24v62h30v-34h26v34h30v-48h26v48h32v-22h20v66z" fill="#161616"/>
-              <g fill="#f4f2ef" opacity=".78">
-                <rect x="84" y="212" width="6" height="8"/><rect x="104" y="228" width="6" height="8"/>
-                <rect x="140" y="168" width="6" height="8"/><rect x="152" y="196" width="6" height="8"/>
-                <rect x="196" y="150" width="6" height="8"/><rect x="212" y="182" width="6" height="8"/>
-                <rect x="248" y="196" width="6" height="8"/>
-              </g>
-              <rect x="176" y="204" width="6" height="8" fill="#e11d1d" opacity=".9"/>
-              <rect x="230" y="228" width="6" height="8" fill="#e11d1d" opacity=".7"/>
-            </g>
-            <path d="M180 80v176M72 168h216" stroke="#262626" stroke-width="5"/>
-            <rect x="58" y="270" width="244" height="8" rx="4" fill="#161616"/>
-          </g>
-
-          <g>
-            <rect x="352" y="70" width="150" height="196" rx="6" fill="#e11d1d"/>
-            <text x="427" y="132" fill="#ffffff" font-family="'JetBrains Mono',monospace" font-size="21" letter-spacing="2" text-anchor="middle">MOSTAFA</text>
-            <text x="427" y="160" fill="#ffffff" font-family="'JetBrains Mono',monospace" font-size="11" letter-spacing="3" text-anchor="middle" opacity=".85">PORTFOLIO</text>
-            <path d="M372 182h110" stroke="#ffffff" stroke-width="2" opacity=".6"/>
-            <text x="427" y="214" fill="#ffffff" font-family="'JetBrains Mono',monospace" font-size="13" letter-spacing="3" text-anchor="middle">2026</text>
-          </g>
-
-          <g>
-            <rect x="548" y="150" width="210" height="7" rx="3" fill="#1e1e1e"/>
-            <rect x="566" y="106" width="14" height="44" rx="2" fill="#2a2a2a"/>
-            <rect x="584" y="96" width="12" height="54" rx="2" fill="#e11d1d"/>
-            <rect x="600" y="112" width="16" height="38" rx="2" fill="#333333"/>
-            <rect x="620" y="102" width="11" height="48" rx="2" fill="#d9d5d0" opacity=".8"/>
-            <rect x="700" y="118" width="30" height="32" rx="4" fill="#242424" stroke="#333333"/>
-            <circle cx="715" cy="134" r="7" fill="none" stroke="#555555" stroke-width="2"/>
-          </g>
-
-          <g class="chair">
-            <rect x="392" y="298" width="176" height="150" rx="28" fill="#141414" stroke="#2b2b2b" stroke-width="2"/>
-            <rect x="404" y="316" width="152" height="12" rx="6" fill="#1a1a1a"/>
-          </g>
-
-          <g class="hit" data-react="him" data-bx="38" data-by="34" tabindex="0" role="button" aria-label="مصطفى">
-            <path d="M398 434c0-58 36-92 82-92s82 34 82 92z" fill="#1a1a1a"/>
-            <path d="M462 372c8 8 28 8 36 0l-6-18h-24z" fill="#e8e4de"/>
-            <path d="M470 352h20v18h-20z" fill="#e8e4de"/>
-            <g class="head">
-              <ellipse cx="480" cy="300" rx="43" ry="47" fill="#efebe4"/>
-              <path d="M437 296c0-30 19-48 43-48s43 18 43 48c-8-14-20-20-43-20s-35 6-43 20z" fill="#141414"/>
-              <path d="M437 296c-2 22 4 40 14 48-6-18-8-32-6-48z" fill="#141414"/>
-              <path d="M523 296c2 22-4 40-14 48 6-18 8-32 6-48z" fill="#141414"/>
-              <g fill="none" stroke="#e11d1d" stroke-width="2.6"><circle cx="464" cy="300" r="11"/><circle cx="497" cy="300" r="11"/><path d="M475 300h11"/></g>
-              <g fill="#141414"><ellipse cx="464" cy="300" rx="2.6" ry="3.4"/><ellipse cx="497" cy="300" rx="2.6" ry="3.4"/></g>
-              <path d="M470 322c5 6 15 6 20 0" fill="none" stroke="#141414" stroke-width="2.6" stroke-linecap="round"/>
-              <path d="M431 258c14-22 84-22 98 0" fill="none" stroke="#e11d1d" stroke-width="6" stroke-linecap="round"/>
-              <rect x="420" y="292" width="15" height="26" rx="7" fill="#e11d1d"/>
-              <rect x="526" y="292" width="15" height="26" rx="7" fill="#e11d1d"/>
-            </g>
-            <g class="arm">
-              <path d="M404 396c-22 4-36 16-40 32h58c0-14-6-26-18-32z" fill="#1a1a1a"/>
-              <ellipse cx="372" cy="424" rx="13" ry="9" fill="#e8e4de"/>
-            </g>
-          </g>
-
-          <g>
-            <rect x="112" y="430" width="976" height="17" rx="5" fill="#161616" stroke="#242424" stroke-width="1.5"/>
-            <rect x="170" y="447" width="14" height="112" fill="#111111"/>
-            <rect x="1016" y="447" width="14" height="112" fill="#111111"/>
-          </g>
-
-          <g class="hit" data-react="monitor" data-bx="62" data-by="24" tabindex="0" role="button" aria-label="الشاشة">
-            <rect x="692" y="392" width="52" height="38" fill="#141414"/>
-            <rect x="648" y="426" width="140" height="9" rx="4" fill="#141414"/>
-            <rect x="596" y="230" width="292" height="170" rx="14" fill="#0f0f0f" stroke="#2a2a2a" stroke-width="3"/>
-            <rect x="608" y="242" width="268" height="146" rx="8" fill="#050505"/>
-            <rect x="608" y="242" width="268" height="146" rx="8" fill="url(#screenGlow)"/>
-            <g class="screen-ui">
-              <circle cx="624" cy="258" r="4" fill="#e11d1d"/>
-              <circle cx="638" cy="258" r="4" fill="#3a3a3a"/>
-              <circle cx="652" cy="258" r="4" fill="#3a3a3a"/>
-              <rect class="code-line" x="622" y="278" width="86" height="7" rx="3.5" fill="#d9d5d0" opacity=".75"/>
-              <rect class="code-line" x="718" y="278" width="46" height="7" rx="3.5" fill="#e11d1d" opacity=".9"/>
-              <rect class="code-line" x="622" y="296" width="52" height="7" rx="3.5" fill="#e11d1d" opacity=".9"/>
-              <rect class="code-line" x="684" y="296" width="96" height="7" rx="3.5" fill="#4a4a4a"/>
-              <rect class="code-line" x="622" y="314" width="120" height="7" rx="3.5" fill="#d9d5d0" opacity=".45"/>
-              <rect class="code-line" x="622" y="332" width="70" height="7" rx="3.5" fill="#4a4a4a"/>
-              <rect class="code-line" x="622" y="356" width="160" height="10" rx="5" fill="#e11d1d" opacity=".22"/>
-            </g>
-          </g>
-
-          <g class="hit" data-react="phone" data-bx="21" data-by="46" tabindex="0" role="button" aria-label="التليفون الأحمر">
-            <path d="M188 430l10-62c1-8 7-12 15-12h116c8 0 14 4 15 12l10 62z" fill="#e11d1d"/>
-            <g class="dial">
-              <circle cx="271" cy="394" r="33" fill="#0d0d0d" stroke="#f4f2ef" stroke-width="2.4"/>
-              <g fill="#f4f2ef">
-                <circle cx="271" cy="372" r="3.2"/><circle cx="282" cy="375" r="3.2"/><circle cx="290" cy="384" r="3.2"/>
-                <circle cx="293" cy="395" r="3.2"/><circle cx="290" cy="406" r="3.2"/><circle cx="282" cy="414" r="3.2"/>
-                <circle cx="271" cy="417" r="3.2"/><circle cx="260" cy="414" r="3.2"/><circle cx="252" cy="406" r="3.2"/>
-                <circle cx="249" cy="395" r="3.2"/><circle cx="252" cy="384" r="3.2"/><circle cx="260" cy="375" r="3.2"/>
-              </g>
-              <circle cx="271" cy="394" r="8" fill="#e11d1d"/>
-            </g>
-            <ellipse cx="271" cy="432" rx="96" ry="8" fill="#000000" opacity=".45"/>
-            <path d="M356 428c22 0 30 10 26 22" fill="none" stroke="#e11d1d" stroke-width="3" opacity=".7"/>
-            <rect x="206" y="352" width="26" height="14" rx="4" fill="#b31414"/>
-            <rect x="312" y="352" width="26" height="14" rx="4" fill="#b31414"/>
-            <g class="hs">
-              <rect x="184" y="336" width="174" height="23" rx="11.5" fill="#e11d1d"/>
-              <circle cx="194" cy="348" r="14" fill="#c4161a"/>
-              <circle cx="348" cy="348" r="14" fill="#c4161a"/>
-            </g>
-            <circle class="pulse" cx="352" cy="330" r="5" fill="#ff5b4d"/>
-            <g class="rings" fill="none" stroke="#e11d1d" stroke-width="3" stroke-linecap="round" opacity="0">
-              <path d="M366 318c10 10 10 26 0 36"/>
-              <path d="M382 306c16 16 16 44 0 60"/>
-              <path d="M398 296c22 22 22 60 0 82"/>
-            </g>
-          </g>
-
-          <g class="hit" data-react="cup" data-bx="49" data-by="52" tabindex="0" role="button" aria-label="فنجان القهوة">
-            <path d="M558 396h38v30a10 10 0 0 1-10 10h-18a10 10 0 0 1-10-10z" fill="#efebe4"/>
-            <path d="M596 402h7a8 8 0 0 1 0 16h-7" fill="none" stroke="#efebe4" stroke-width="3.5"/>
-            <g class="steam" fill="none" stroke="#efebe4" stroke-width="2.4" opacity=".45" stroke-linecap="round">
-              <path d="M567 388c-5-7 5-10 0-17"/>
-              <path d="M580 388c-5-7 5-10 0-17"/>
-            </g>
-          </g>
-
-          <g class="hit" data-react="papers" data-bx="74" data-by="58" tabindex="0" role="button" aria-label="أوراق">
-            <g class="papers">
-              <rect x="876" y="404" width="86" height="26" rx="3" fill="#c9c5be" transform="rotate(-4 919 417)"/>
-              <rect x="880" y="400" width="86" height="26" rx="3" fill="#e3dfd8" transform="rotate(2 923 413)"/>
-              <rect x="884" y="396" width="86" height="26" rx="3" fill="#f4f2ef"/>
-              <g stroke="#b8b3ab" stroke-width="2"><path d="M894 404h58M894 410h44"/></g>
-            </g>
-          </g>
-
-          <g class="hit" data-react="plant" data-bx="87" data-by="60" tabindex="0" role="button" aria-label="النبات">
-            <g class="leaves">
-              <path d="M1072 470c-26-4-42-24-42-48 24 4 40 22 42 48z" fill="#d9d5d0" opacity=".9"/>
-              <path d="M1072 470c24-6 38-26 38-50-24 6-38 24-38 50z" fill="#efebe4" opacity=".85"/>
-              <path d="M1072 452c-14-18-14-40-2-56 12 16 12 40 2 56z" fill="#bdb8b0" opacity=".9"/>
-              <path d="M1072 470c8-22 26-34 46-34-6 22-24 34-46 34z" fill="#c9c5be" opacity=".8"/>
-            </g>
-            <path d="M1044 470h56l-7 50h-42z" fill="#161616" stroke="#282828" stroke-width="2"/>
-            <path d="M1044 470h56l-2 12h-52z" fill="#222222"/>
-          </g>
-
-          <g class="hit" data-react="lamp" data-bx="79" data-by="36" tabindex="0" role="button" aria-label="اللمبة">
-            <ellipse cx="986" cy="430" rx="26" ry="8" fill="#141414"/>
-            <path d="M986 426c0-42-6-72-24-92" fill="none" stroke="#2a2a2a" stroke-width="7" stroke-linecap="round"/>
-            <path d="M968 322l-58 22 30 52 56-28z" fill="#1b1b1b" stroke="#333333" stroke-width="2"/>
-            <ellipse cx="938" cy="370" rx="16" ry="8" fill="#ffd9a8" opacity=".9"/>
-            <polygon class="cone" points="938,372 812,432 1064,432" fill="url(#lampCone)" opacity=".1"/>
-          </g>
-        </svg>
+        <figure class="scene" id="scene">
+          <img class="scene-base" src="assets/room.webp" srcset="assets/room-m.webp 1100w, assets/room.webp 1672w" sizes="(max-width:760px) 100vw, 1160px" width="1672" height="941" alt="أوضة شغل بالليل: مصطفى قاعد ورا المكتب، تليفون أحمر قديم، شاشة كود، لمبة، نبات، وشباك على القاهرة">
+          <img class="sprite sp-phone" src="assets/sp-phone.webp" alt="" aria-hidden="true">
+          <img class="sprite sp-plant" src="assets/sp-plant.webp" alt="" aria-hidden="true">
+          <img class="sprite sp-papers" src="assets/sp-papers.webp" alt="" aria-hidden="true">
+          <div class="fx fx-lamp" aria-hidden="true"></div>
+          <div class="fx fx-screen" aria-hidden="true"></div>
+          <div class="fx fx-him" aria-hidden="true"></div>
+          <div class="fx fx-steam" aria-hidden="true"></div>
+          <button class="hot" type="button" data-react="phone" style="--x:0%;--y:55%;--w:26%;--h:31%" aria-label="التليفون الأحمر: كلّمني"></button>
+          <button class="hot" type="button" data-react="cup" style="--x:30%;--y:64%;--w:14%;--h:22%" aria-label="فنجان القهوة"></button>
+          <button class="hot" type="button" data-react="him" style="--x:36%;--y:12%;--w:24%;--h:60%" aria-label="مصطفى: عني"></button>
+          <button class="hot" type="button" data-react="monitor" style="--x:61%;--y:26%;--w:24%;--h:42%" aria-label="الشاشة: المشاريع"></button>
+          <button class="hot" type="button" data-react="lamp" style="--x:81%;--y:18%;--w:17%;--h:24%" aria-label="اللمبة"></button>
+          <button class="hot" type="button" data-react="papers" style="--x:73%;--y:68%;--w:20%;--h:22%" aria-label="الأوراق"></button>
+          <button class="hot" type="button" data-react="window" style="--x:0%;--y:0%;--w:23%;--h:60%" aria-label="الشباك"></button>
+          <button class="hot" type="button" data-react="plant" style="--x:17%;--y:0%;--w:12%;--h:30%" aria-label="النبات"></button>
+          <div class="bubble" id="bubble" role="status" aria-live="polite"></div>
+        </figure>
       </div>
     </div>
   </section>
@@ -566,6 +401,6 @@
   </div>
 </div>
 
-<script src="assets/app.js?v=6"></script>
+<script src="assets/app.js?v=8"></script>
 </body>
 </html>

@@ -92,53 +92,49 @@
   }
 
   /* ---------------- scene ---------------- */
-  var stage = $('#stage'), bubble = $('#bubble'), hint = $('#hint');
+  var scene = $('#scene'), bubble = $('#bubble'), hint = $('#hint');
   var SCENE = {
-    phone: { cls: ['act-hs', 'act-dial', 'act-rings'], msg: 'ألو؟ مين معايا؟ — لو عندك فكرة، كلّمني.', ring: true, go: 'contact' },
-    him: { cls: ['act-head', 'act-arm'], msg: 'أهلاً، أنا مصطفى. خليني أحكيلك عني.', go: 'about' },
-    monitor: { cls: ['act-screen'], msg: 'الشاشة دي فيها المشاريع. خدلك لفة.', go: 'works' },
-    lamp: { cls: ['act-lamp'], msg: 'نوّر. أنا بشتغل بالليل أكتر.' },
-    cup: { cls: ['act-cup'], msg: 'قهوة رقم ٣ النهاردة، ولسه في شغل.' },
-    papers: { cls: ['act-papers'], msg: 'دي أفكار لسه على الورق.' },
-    plant: { cls: ['act-plant'], msg: 'لسه عايش، مش عارف إزاي.' },
-    window: { cls: ['act-window'], msg: 'القاهرة بالليل، والساعة بتعدّي.' }
+    phone: { cls: 'act-phone', msg: 'ألو؟ مين معايا؟ — لو عندك فكرة، كلّمني.', ring: true, go: 'contact' },
+    him: { cls: 'act-him', msg: 'أهلاً، أنا مصطفى. خليني أحكيلك عني.', go: 'about' },
+    monitor: { cls: 'act-monitor', msg: 'الشاشة دي فيها المشاريع. خدلك لفة.', go: 'works' },
+    lamp: { cls: 'act-lamp', msg: 'نوّر. أنا بشتغل بالليل أكتر.' },
+    cup: { cls: 'act-cup', msg: 'قهوة رقم ٣ النهاردة، ولسه في شغل.' },
+    papers: { cls: 'act-papers', msg: 'دي أفكار لسه على الورق.' },
+    plant: { cls: 'act-plant', msg: 'لسه عايش، مش عارف إزاي.' },
+    window: { cls: 'act-window', msg: 'القاهرة بالليل، والساعة بتعدّي.' }
   };
-  var bubbleTimer = null, lastGroup = null;
+  var ACTS = Object.keys(SCENE).map(function (k) { return SCENE[k].cls; });
+  var bubbleTimer = null, actTimer = null;
   function hideBubble() { if (bubble) bubble.classList.remove('show'); }
   function react(el) {
-    var key = el.getAttribute('data-react');
-    var cfg = SCENE[key];
-    if (!cfg) return;
-    if (lastGroup) cfg.cls.concat(['act-hs','act-dial','act-rings','act-head','act-arm','act-screen','act-lamp','act-cup','act-papers','act-plant','act-window']).forEach(function (c) { lastGroup.classList.remove(c); });
-    void el.getBoundingClientRect();
-    cfg.cls.forEach(function (c) { el.classList.add(c); });
-    lastGroup = el;
-    setTimeout(function () { cfg.cls.forEach(function (c) { el.classList.remove(c); }); }, 1700);
+    var cfg = SCENE[el.getAttribute('data-react')];
+    if (!cfg || !scene) return;
+    ACTS.forEach(function (c) { scene.classList.remove(c); });
+    void scene.offsetWidth;
+    scene.classList.add(cfg.cls);
+    clearTimeout(actTimer);
+    actTimer = setTimeout(function () { scene.classList.remove(cfg.cls); }, 1900);
     if (cfg.ring) ringPhone();
-    if (bubble && stage) {
+    if (bubble) {
+      var x = parseFloat(el.style.getPropertyValue('--x')) || 10;
+      var y = parseFloat(el.style.getPropertyValue('--y')) || 40;
       bubble.textContent = cfg.msg;
-      var bx = parseFloat(el.getAttribute('data-bx')) || 20;
-      var by = parseFloat(el.getAttribute('data-by')) || 40;
-      if (bx > 62) { bubble.style.left = 'auto'; bubble.style.right = (100 - bx) + '%'; }
-      else { bubble.style.right = 'auto'; bubble.style.left = bx + '%'; }
-      bubble.style.top = by + '%';
+      bubble.style.left = Math.min(62, Math.max(4, x)) + '%';
+      bubble.style.top = Math.max(2, y - 16) + '%';
       bubble.classList.add('show');
       clearTimeout(bubbleTimer);
-      bubbleTimer = setTimeout(hideBubble, 3600);
+      bubbleTimer = setTimeout(hideBubble, 3800);
     }
     if (hint) hint.classList.add('gone');
     if (cfg.go) {
       setTimeout(function () {
-        var target = document.getElementById(cfg.go);
-        if (target) target.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
-      }, 700);
+        var t = document.getElementById(cfg.go);
+        if (t) t.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+      }, 900);
     }
   }
-  $$('.hit').forEach(function (el) {
+  $$('.hot').forEach(function (el) {
     el.addEventListener('click', function () { react(el); });
-    el.addEventListener('keydown', function (e) {
-      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); react(el); }
-    });
   });
 
   /* ---------------- reveal on scroll ---------------- */
