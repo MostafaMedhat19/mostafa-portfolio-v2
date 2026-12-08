@@ -94,9 +94,9 @@
   /* ---------------- scene ---------------- */
   var stage = $('#stage'), bubble = $('#bubble'), hint = $('#hint');
   var SCENE = {
-    phone: { cls: ['act-hs', 'act-dial', 'act-rings'], msg: 'ألو؟ مين معايا؟ — لو عندك فكرة، كلّمني.', ring: true },
-    him: { cls: ['act-head', 'act-arm'], msg: 'أهلاً، أنا مصطفى. تحت هنا كل اللي بنيته.' },
-    monitor: { cls: ['act-screen'], msg: 'الشاشة دي فيها المشاريع، من أول واحد لآخر واحد.' },
+    phone: { cls: ['act-hs', 'act-dial', 'act-rings'], msg: 'ألو؟ مين معايا؟ — لو عندك فكرة، كلّمني.', ring: true, go: 'contact' },
+    him: { cls: ['act-head', 'act-arm'], msg: 'أهلاً، أنا مصطفى. خليني أحكيلك عني.', go: 'about' },
+    monitor: { cls: ['act-screen'], msg: 'الشاشة دي فيها المشاريع. خدلك لفة.', go: 'works' },
     lamp: { cls: ['act-lamp'], msg: 'نوّر. أنا بشتغل بالليل أكتر.' },
     cup: { cls: ['act-cup'], msg: 'قهوة رقم ٣ النهاردة، ولسه في شغل.' },
     papers: { cls: ['act-papers'], msg: 'دي أفكار لسه على الورق.' },
@@ -124,6 +124,12 @@
       bubbleTimer = setTimeout(hideBubble, 3600);
     }
     if (hint) hint.classList.add('gone');
+    if (cfg.go) {
+      setTimeout(function () {
+        var target = document.getElementById(cfg.go);
+        if (target) target.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+      }, 700);
+    }
   }
   $$('.hit').forEach(function (el) {
     el.addEventListener('click', function () { react(el); });
