@@ -73,6 +73,12 @@
       if (soundOn) startAmbient(); else stopAmbient();
     });
   }
+  var volSlider = $('#volSlider');
+  if (volSlider) {
+    volSlider.addEventListener('input', function () {
+      if (ambient) { try { ambient.master.gain.value = Math.max(0.0001, volSlider.value / 100 * 0.65); } catch (e) {} }
+    });
+  }
   function ringPhone() {
     if (!soundOn) return;
     var ac = audio(); if (!ac) return;
@@ -126,7 +132,11 @@
       bubbleTimer = setTimeout(hideBubble, 3800);
     }
     if (hint) hint.classList.add('gone');
-    if (cfg.go) {
+    $$('.hot').forEach(function (o) { o.classList.remove('is-on'); });
+    el.classList.add('is-on');
+    clearTimeout(react._t);
+    react._t = setTimeout(function () { el.classList.remove('is-on'); }, 2800);
+    if (cfg.go && !el.getAttribute('data-go')) {
       setTimeout(function () {
         var t = document.getElementById(cfg.go);
         if (t) t.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
@@ -134,8 +144,36 @@
     }
   }
   $$('.hot').forEach(function (el) {
-    el.addEventListener('click', function () { react(el); });
+    el.addEventListener('click', function () {
+      react(el);
+      var go = el.getAttribute('data-go');
+      if (go) setTimeout(function () { openScene(go); }, 240);
+    });
   });
+
+  /* ---------------- full-screen scenes ---------------- */
+  var sceneViews = $$('.scene-view'), topbar = $('#dock'), homeScene = $('#scene-home');
+  function openScene(id) {
+    var target = document.getElementById('scene-' + id);
+    if (!target) return;
+    sceneViews.forEach(function (s) {
+      var on = (s === target);
+      s.classList.toggle('is-active', on);
+      if (on) s.scrollTop = 0;
+    });
+    document.body.classList.add('scene-open');
+    if (topbar) topbar.classList.add('is-hidden');
+    try { history.replaceState(null, '', '#' + id); } catch (e) {}
+  }
+  function closeScene() {
+    sceneViews.forEach(function (s) { s.classList.toggle('is-active', s === homeScene); });
+    document.body.classList.remove('scene-open');
+    if (topbar) topbar.classList.remove('is-hidden');
+    try { history.replaceState(null, '', '#home'); } catch (e) {}
+  }
+  window.openScene = openScene; window.closeScene = closeScene;
+  $$('[data-close]').forEach(function (b) { b.addEventListener('click', closeScene); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeScene(); });
 
   /* ---------------- reveal on scroll ---------------- */
   var revealEls = $$('.reveal');

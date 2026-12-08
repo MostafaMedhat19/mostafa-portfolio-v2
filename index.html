@@ -16,106 +16,136 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="assets/styles.css?v=15">
+<link rel="stylesheet" href="assets/styles.css?v=19">
 </head>
 <body>
 <div class="grain" aria-hidden="true"></div>
 <div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
 
-<header class="dock" id="dock">
-  <a class="dock-me" href="#top" aria-label="مصطفى مدحت — للأعلى">
-    <svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="16" cy="16" r="14" fill="none" stroke="var(--accent)" stroke-width="1.8" stroke-dasharray="3.2 5.4" opacity=".9"/><g fill="currentColor" opacity=".85"><circle cx="16.00" cy="5.80" r="1.70"/><circle cx="22.00" cy="7.75" r="1.70"/><circle cx="25.70" cy="12.85" r="1.70"/><circle cx="25.70" cy="19.15" r="1.70"/><circle cx="22.00" cy="24.25" r="1.70"/><circle cx="16.00" cy="26.20" r="1.70"/><circle cx="10.00" cy="24.25" r="1.70"/><circle cx="6.30" cy="19.15" r="1.70"/><circle cx="6.30" cy="12.85" r="1.70"/><circle cx="10.00" cy="7.75" r="1.70"/></g><circle cx="16" cy="16" r="4.6" fill="var(--accent)"/><circle cx="16" cy="16" r="1.6" fill="#fff" opacity=".9"/></svg>
-    <span class="dock-name">مصطفى مدحت</span>
+<header class="topbar" id="dock">
+  <a class="brand" href="#top" aria-label="مصطفى مدحت — للأعلى">
+    <img class="brand-avatar" src="assets/avatar.webp" alt="مصطفى مدحت" width="240" height="240">
+    <span class="brand-name">مصطفى مدحت</span>
   </a>
-  <nav class="dock-nav" aria-label="التنقل الرئيسي">
-    <a href="#works" data-nav="works">المشاريع</a>
-    <a href="#approach" data-nav="approach">طريقة الشغل</a>
-    <a href="#about" data-nav="about">عني</a>
-    <a href="#stack" data-nav="stack">الأدوات</a>
-    <a href="#contact" data-nav="contact">تواصل</a>
-  </nav>
-  <div class="dock-tools">
-    <button class="icon-btn" id="soundBtn" type="button" aria-pressed="false" aria-label="تشغيل الصوت المحيط" title="صوت">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.2L12 5.6v12.8L7.2 14.5H4z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path class="wave" d="M15.4 9.2a4 4 0 0 1 0 5.6M18 6.8a7.6 7.6 0 0 1 0 10.4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
-    </button>
-    <button class="icon-btn" id="themeBtn" type="button" aria-label="تبديل الوضع الليلي" title="الوضع">
-      <svg class="ico-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M18.7 5.3l-1.6 1.6M6.9 17.1l-1.6 1.6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
-      <svg class="ico-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.4A8.2 8.2 0 0 1 9.6 4a8.4 8.4 0 1 0 10.4 10.4z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
-    </button>
-    <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mobileMenu" aria-label="القائمة">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
-    </button>
-  </div>
-  <div class="mobile-menu" id="mobileMenu" hidden>
-    <a href="#works">المشاريع</a>
-    <a href="#approach">طريقة الشغل</a>
-    <a href="#about">عني</a>
-    <a href="#stack">الأدوات</a>
-    <a href="#contact">تواصل</a>
+  <button class="menu-trigger" id="menuBtn" type="button" aria-expanded="false" aria-controls="mobileMenu">
+    <span>القائمة</span>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+  </button>
+  <div class="menu-panel" id="mobileMenu" hidden>
+    <p class="mp-label">تنقّل</p>
+    <div class="mp-cards">
+      <a class="mp-card" href="#works" data-nav="works">
+        <span class="mp-num mono">01</span>
+        <span class="mp-title">المشاريع</span>
+        <span class="mp-sub">شغل منشور على النت</span>
+      </a>
+      <a class="mp-card" href="#approach" data-nav="approach">
+        <span class="mp-num mono">02</span>
+        <span class="mp-title">طريقة الشغل</span>
+        <span class="mp-sub">من الفكرة للرابط</span>
+      </a>
+      <a class="mp-card" href="#about" data-nav="about">
+        <span class="mp-num mono">03</span>
+        <span class="mp-title">عني</span>
+        <span class="mp-sub">مين مصطفى</span>
+      </a>
+    </div>
+    <ul class="mp-list">
+      <li><a href="#stack" data-nav="stack">الأدوات <span class="mono">C# · Angular · SQL</span></a></li>
+      <li><a href="#contact" data-nav="contact">تواصل <span class="mono">WhatsApp</span></a></li>
+    </ul>
+    <div class="mp-foot">
+      <a class="btn btn-primary" href="#contact">كلّمني</a>
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="تبديل الوضع الليلي" title="الوضع">
+        <svg class="ico-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M18.7 5.3l-1.6 1.6M6.9 17.1l-1.6 1.6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+        <svg class="ico-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.4A8.2 8.2 0 0 1 9.6 4a8.4 8.4 0 1 0 10.4 10.4z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+      </button>
+    </div>
   </div>
 </header>
 
 <main id="top">
-  <!-- ============================ hero -->
-  <section class="hero" id="home">
-    <div class="hero-bg" aria-hidden="true">
-      <div class="hero-glow"></div>
-      <div class="hero-grid"></div>
+  <section class="scene-view is-active" id="scene-home" aria-label="الأوضة">
+<div class="hero">
+    <div class="scene" id="scene">
+      <div class="scene-inner">
+        <img class="scene-base base-night" src="assets/room-him-night.webp" width="1672" height="941" alt="أوضة شغل بالليل: مصطفى ورا المكتب، تليفون أحمر قديم، شاشة كود، لمبة، نبات، وشباك على القاهرة">
+        <img class="scene-base base-day" src="assets/room-him-day.webp" width="1672" height="941" alt="نفس الأوضة في ضوء النهار: مصطفى ورا المكتب، تليفون أحمر قديم، شاشة كود، لمبة، نبات، وشباك على القاهرة">
+        <div class="clouds" aria-hidden="true"></div>
+        <div class="dust" aria-hidden="true"></div>
+        <div class="fx fx-lamp" aria-hidden="true"></div>
+        <div class="fx fx-screen" aria-hidden="true"></div>
+        <div class="fx fx-him" aria-hidden="true"></div>
+        <div class="fx fx-steam" aria-hidden="true"></div>
+            <button class="hot" type="button" data-react="window" style="--x:3%;--y:27%;--w:16%;--h:52%" aria-label="الشباك: القاهرة">
+              <span class="hot-glow" aria-hidden="true"></span>
+              <span class="hot-dot" aria-hidden="true"></span>
+              <span class="hot-bubble">القاهرة</span>
+            </button>
+            <button class="hot" type="button" data-react="plant" style="--x:18%;--y:14%;--w:12%;--h:30%" aria-label="النبات">
+              <span class="hot-glow" aria-hidden="true"></span>
+              <span class="hot-dot" aria-hidden="true"></span>
+              <span class="hot-bubble">لسه عايش</span>
+            </button>
+            <button class="hot" type="button" data-react="phone" data-go="contact" style="--x:1%;--y:66%;--w:21%;--h:31%" aria-label="التليفون: كلّمني">
+              <span class="hot-glow" aria-hidden="true"></span>
+              <span class="hot-dot" aria-hidden="true"></span>
+              <span class="hot-bubble">كلّمني</span>
+            </button>
+            <button class="hot" type="button" data-react="cup" style="--x:28%;--y:65%;--w:12%;--h:18%" aria-label="فنجان القهوة">
+              <span class="hot-glow" aria-hidden="true"></span>
+              <span class="hot-dot" aria-hidden="true"></span>
+              <span class="hot-bubble">قهوة رقم ٣</span>
+            </button>
+            <button class="hot" type="button" data-react="him" data-go="about" style="--x:36%;--y:30%;--w:26%;--h:58%" aria-label="مصطفى: عني">
+              <span class="hot-glow" aria-hidden="true"></span>
+              <span class="hot-dot" aria-hidden="true"></span>
+              <span class="hot-bubble">اعرف عني</span>
+            </button>
+            <button class="hot" type="button" data-react="monitor" data-go="works" style="--x:60%;--y:30%;--w:22%;--h:40%" aria-label="الشاشة: المشاريع">
+              <span class="hot-glow" aria-hidden="true"></span>
+              <span class="hot-dot" aria-hidden="true"></span>
+              <span class="hot-bubble">افتح المشاريع</span>
+            </button>
+            <button class="hot" type="button" data-react="lamp" data-go="stack" style="--x:74%;--y:22%;--w:13%;--h:32%" aria-label="الأدوات">
+              <span class="hot-glow" aria-hidden="true"></span>
+              <span class="hot-dot" aria-hidden="true"></span>
+              <span class="hot-bubble">الأدوات</span>
+            </button>
+            <button class="hot" type="button" data-react="papers" data-go="approach" style="--x:70%;--y:70%;--w:18%;--h:20%" aria-label="الأوراق">
+              <span class="hot-glow" aria-hidden="true"></span>
+              <span class="hot-dot" aria-hidden="true"></span>
+              <span class="hot-bubble">طريقة الشغل</span>
+            </button>
+        <div class="scene-shade" aria-hidden="true"></div>
+      </div>
+    </div>
+
+    <div class="sound-pill">
+      <button class="sp-btn" id="soundBtn" type="button" aria-pressed="false" aria-label="تشغيل الصوت المحيط">
+        <span class="sp-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 9.5h3.2L12 5.6v12.8L7.2 14.5H4z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path class="wave" d="M15.4 9.2a4 4 0 0 1 0 5.6M18 6.8a7.6 7.6 0 0 1 0 10.4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></span>
+        <span class="sp-label">اسمع الڤايب</span>
+      </button>
+      <input class="sp-range" id="volSlider" type="range" min="0" max="100" value="70" aria-label="مستوى الصوت">
     </div>
 
     <div class="hero-top">
-      <p class="kicker reveal"><span class="dot"></span> مهندس برمجيات · القاهرة</p>
-      <h1 class="reveal" style="--d:.05s">ببني منتجات <span class="marker">كاملة<svg viewBox="0 0 200 18" preserveAspectRatio="none" aria-hidden="true"><path d="M3 13c34-7 72-10 110-8 26 1 52 4 84 8" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg></span>، من الفكرة للرابط.</h1>
-      <p class="hero-lede reveal" style="--d:.1s">
-        أنا <strong>مصطفى مدحت</strong>، طالب IT سنة تانية. بكتب الواجهة والباك اند وقاعدة البيانات،
-        وبطلّع الشغل منشور على النت، مش على الجهاز بس.
-      </p>
-      <div class="hero-cta reveal" style="--d:.15s">
+      <p class="kicker"><span class="dot"></span> مهندس برمجيات · القاهرة</p>
+      <h1>ببني منتجات <span class="marker">كاملة<svg viewBox="0 0 200 18" preserveAspectRatio="none" aria-hidden="true"><path d="M3 13c34-7 72-10 110-8 26 1 52 4 84 8" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg></span>، من الفكرة للرابط.</h1>
+      <p class="hero-lede">أنا <strong>مصطفى مدحت</strong>، طالب IT سنة تانية. بكتب الواجهة والباك اند وقاعدة البيانات، وبطلّع الشغل منشور على النت، مش على الجهاز بس.</p>
+      <div class="hero-cta">
         <a class="btn btn-primary" href="#works">شوف المشاريع
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </a>
         <a class="btn btn-ghost" href="#contact">كلمني</a>
       </div>
-    </div>
-
-    <div class="stage-wrap reveal" style="--d:.2s">
-      <div class="stage" id="stage">
-        <figure class="scene" id="scene">
-          <div class="scene-inner">
-            <img class="scene-base base-night" src="assets/room-night.webp" width="1672" height="941" alt="أوضة شغل بالليل: مصطفى ورا المكتب، تليفون أحمر قديم، شاشة كود، لمبة، نبات، وشباك على القاهرة">
-            <img class="scene-base base-day" src="assets/room-day.webp" width="1672" height="941" alt="نفس الأوضة في ضوء النهار: مصطفى ورا المكتب، تليفون أحمر قديم، شاشة كود، لمبة، نبات، وشباك على القاهرة">
-            <div class="fx fx-lamp" aria-hidden="true"></div>
-            <div class="fx fx-screen" aria-hidden="true"></div>
-            <div class="fx fx-him" aria-hidden="true"></div>
-            <div class="fx fx-steam" aria-hidden="true"></div>
-            <button class="hot" type="button" data-react="phone" data-label="التليفون" style="--x:12%;--y:77%" aria-label="التليفون الأحمر: كلّمني"></button>
-            <button class="hot" type="button" data-react="cup" data-label="قهوة" style="--x:39%;--y:76%" aria-label="فنجان القهوة"></button>
-            <button class="hot" type="button" data-react="him" data-label="أنا" style="--x:47%;--y:28%" aria-label="مصطفى: عني"></button>
-            <button class="hot" type="button" data-react="monitor" data-label="الشغل" style="--x:75%;--y:53%" aria-label="الشاشة: المشاريع"></button>
-            <button class="hot" type="button" data-react="lamp" data-label="اللمبة" style="--x:93%;--y:31%" aria-label="اللمبة"></button>
-            <button class="hot" type="button" data-react="papers" data-label="أفكار" style="--x:89%;--y:85%" aria-label="الأوراق"></button>
-            <button class="hot" type="button" data-react="window" data-label="القاهرة" style="--x:11.5%;--y:30%" aria-label="الشباك"></button>
-            <button class="hot" type="button" data-react="plant" data-label="النبات" style="--x:27%;--y:14%" aria-label="النبات"></button>
-          </div>
-          <div class="bubble" id="bubble" role="status" aria-live="polite"></div>
-        </figure>
-        <p class="hint" id="hint">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3l14 8-6 1.6L10 19z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
-          دوس على أي نقطة في الأوضة
-        </p>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============================ ticker -->
-  <div class="ticker" aria-hidden="true">
-    <div class="ticker-track" id="tickerTrack">
-      <span>C#</span><i>·</i><span>ASP.NET Core</span><i>·</i><span>Angular</span><i>·</i><span>SQL Server</span><i>·</i><span>Flutter</span><i>·</i><span>Three.js</span><i>·</i><span>WPF</span><i>·</i><span>Python</span><i>·</i><span>PostgreSQL</span><i>·</i><span>Cloudflare</span><i>·</i><span>Vercel</span><i>·</i>
+      <p class="hint" id="hint">دوس على أي عنصر في الأوضة</p>
     </div>
   </div>
-
-  <!-- ============================ works -->
-  <section class="section works" id="works">
+  </section>
+  <section class="scene-view" id="scene-works" aria-label="أعمال مختارة">
+    <div class="sv-bg" style="background-image:url(assets/scene-works.webp)"></div>
+    <div class="sv-inner">
     <div class="wrap">
       <header class="sec-head reveal">
         <p class="label"><span class="mono">01</span> أعمال مختارة</p>
@@ -252,10 +282,12 @@
         </li>
       </ul>
     </div>
+    </div>
+    <button class="sv-back" type="button" data-close><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> رجوع</button>
   </section>
-
-  <!-- ============================ approach -->
-  <section class="section approach" id="approach">
+  <section class="scene-view" id="scene-approach" aria-label="طريقة الشغل">
+    <div class="sv-bg" style="background-image:url(assets/scene-approach.webp)"></div>
+    <div class="sv-inner">
     <div class="wrap">
       <header class="sec-head reveal">
         <p class="label"><span class="mono">03</span> طريقة الشغل</p>
@@ -279,10 +311,12 @@
         </li>
       </ol>
     </div>
+    </div>
+    <button class="sv-back" type="button" data-close><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> رجوع</button>
   </section>
-
-  <!-- ============================ about -->
-  <section class="section about" id="about">
+  <section class="scene-view" id="scene-about" aria-label="عني">
+    <div class="sv-bg" style="background-image:url(assets/scene-about-him.webp)"></div>
+    <div class="sv-inner">
     <div class="wrap about-grid">
       <div class="about-copy reveal">
         <p class="label"><span class="mono">04</span> عني</p>
@@ -311,10 +345,12 @@
         </dl>
       </aside>
     </div>
+    </div>
+    <button class="sv-back" type="button" data-close><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> رجوع</button>
   </section>
-
-  <!-- ============================ stack -->
-  <section class="section stack" id="stack">
+  <section class="scene-view" id="scene-stack" aria-label="الأدوات">
+    <div class="sv-bg" style="background-image:url(assets/scene-stack.webp)"></div>
+    <div class="sv-inner">
     <div class="wrap">
       <header class="sec-head reveal">
         <p class="label"><span class="mono">05</span> الأدوات</p>
@@ -343,10 +379,12 @@
         </div>
       </div>
     </div>
+    </div>
+    <button class="sv-back" type="button" data-close><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> رجوع</button>
   </section>
-
-  <!-- ============================ contact -->
-  <section class="section contact" id="contact">
+  <section class="scene-view" id="scene-contact" aria-label="تواصل">
+    <div class="sv-bg" style="background-image:url(assets/scene-contact.webp)"></div>
+    <div class="sv-inner">
     <div class="wrap">
       <div class="contact-card reveal">
         <p class="label"><span class="mono">06</span> تواصل</p>
@@ -360,6 +398,8 @@
         <p class="contact-note mono">القاهرة · متاح للشغل عن بُعد</p>
       </div>
     </div>
+    </div>
+    <button class="sv-back" type="button" data-close><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> رجوع</button>
   </section>
 </main>
 
@@ -384,6 +424,6 @@
   </div>
 </div>
 
-<script src="assets/app.js?v=9"></script>
+<script src="assets/app.js?v=11"></script>
 </body>
 </html>
