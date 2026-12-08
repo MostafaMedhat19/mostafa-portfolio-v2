@@ -16,7 +16,7 @@
   if (mobile.matches) {
     var wrap = document.createElement('div'); wrap.className = 'rm-panwrap';
     stage.parentNode.insertBefore(wrap, stage); wrap.appendChild(stage);
-    var center = function () { wrap.scrollLeft = Math.max(0, stage.offsetWidth * 0.6095 - wrap.clientWidth / 2); };
+    var center = function () { wrap.scrollLeft = 0; };
     center(); requestAnimationFrame(center);
     window.addEventListener('load', center); setTimeout(center, 400);
   }
