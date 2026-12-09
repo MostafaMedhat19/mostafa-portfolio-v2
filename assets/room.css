@@ -80,8 +80,14 @@
   .rm-keys{position:static;padding:20px 16px 8px;display:grid;grid-template-columns:repeat(3,1fr);gap:11px}
   .rm-keys button{height:44px;padding:0 8px;font-size:13px;width:100%}
   .rm-keys button[data-go="contact"]{grid-column:2/4}
-  .rm-keys #modeBtn{grid-column:1/-1;border-color:rgba(242,240,233,.28);color:rgba(242,240,233,.82);background:transparent}
-  .rm-hint{display:block;position:static;margin:14px 0 0;text-align:center;font-size:12px;color:rgba(242,240,233,.5);transition:opacity .5s}
+  .rm-keys #modeBtn{grid-column:1/-1;margin-top:7px;border-color:rgba(242,240,233,.36);color:rgba(242,240,233,.88);background:rgba(242,240,233,.055)}
+  .rm-hint{display:block;position:static;margin:16px 0 0;text-align:center;font-size:13px;line-height:1.5;letter-spacing:.2px;color:rgba(242,240,233,.72);transition:opacity .5s}
   .rm-tip span{font-size:13px}
+}
+@media (max-width:360px){
+  .rm-stage::before{height:10%}
+  .rm-stage::after{height:9%}
+  .rm-title{padding:20px 16px 0}
+  .rm-keys{padding:18px 14px 6px;gap:10px}
 }
 @media (prefers-reduced-motion:reduce){.rl,.cl,.rm-steam i,.rm-dust b{animation:none!important}.rm-night,.rm-glow,.rm-tip,.rm-dot{transition:none}}
