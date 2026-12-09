@@ -1,0 +1,35 @@
+[
+ {
+  "id": "academy-sample",
+  "title": "أكاديمية السباحة",
+  "titleEn": "AquaSwim Academy",
+  "intro": "منصة أكاديمية السباحة لمتابعة التدريب والتقدم.",
+  "introEn": "Swimming academy platform for training and progress.",
+  "tag": "Web App",
+  "preview": "assets/work/aquaswim-preview.webp",
+  "url": null,
+  "note": "recovered from the old portfolio; live link and details still to be confirmed with Mostafa"
+ },
+ {
+  "id": "store-sample",
+  "title": "Elegance Watches",
+  "titleEn": "Elegance Watches",
+  "intro": "متجر ساعات بتجربة عرض أنيقة.",
+  "introEn": "A premium watch shopping experience.",
+  "tag": "Web App",
+  "preview": "assets/work/elegance-watches-preview.webp",
+  "url": null,
+  "note": "recovered from the old portfolio; live link and details still to be confirmed with Mostafa"
+ },
+ {
+  "id": "tasks-sample",
+  "title": "نظام الكاشير",
+  "titleEn": "Cashier System",
+  "intro": "واجهة تعرّف بنظام نقاط البيع وإدارة المتجر.",
+  "introEn": "A landing page for point-of-sale and store management.",
+  "tag": "Web App",
+  "preview": "assets/work/cashier-preview.webp",
+  "url": null,
+  "note": "recovered from the old portfolio; live link and details still to be confirmed with Mostafa"
+ }
+]
