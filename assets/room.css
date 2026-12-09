@@ -131,3 +131,26 @@ html[data-theme="light"] .room-theme{color:#1a1a1a;background:rgba(250,247,242,.
 #scene-works .p-arrow{color:#8f8b84}
 #scene-works .plist a:hover .p-arrow{color:#f2f0e9}
 #scene-works .sv-back:hover{border-color:rgba(242,240,233,.55);color:#f2f0e9}
+
+/* ---- remaining scenes: monochrome pass via the palette variables (red lives on the phone only) ---- */
+#scene-about,#scene-approach,#scene-stack,#scene-contact,#layer-story,#layer-beyond{
+  --bg:#080808;--bg-soft:#101010;--surface:rgba(12,12,12,.74);--surface-2:#141414;
+  --ink:#f2f0e9;--ink-soft:#d8d4cc;--muted:#b8b8b8;
+  --line:rgba(242,240,233,.13);--line-strong:rgba(242,240,233,.3);
+  --accent:#f2f0e9;--accent-soft:rgba(242,240,233,.07);
+  --shadow:none;background:#080808;
+}
+#scene-about .sv-bg,#scene-approach .sv-bg,#scene-stack .sv-bg,#scene-contact .sv-bg,
+#layer-story .sv-bg,#layer-beyond .sv-bg{filter:grayscale(1) contrast(1.06) brightness(.58)}
+#scene-about .tag,#scene-approach .tag,#scene-stack .tag,#scene-contact .tag,
+#layer-story .tag,#layer-beyond .tag{background:rgba(242,240,233,.07);color:#ddd9d1;border-color:rgba(242,240,233,.2)}
+#scene-about .btn-primary,#scene-approach .btn-primary,#scene-stack .btn-primary,#scene-contact .btn-primary,
+#layer-story .btn-primary,#layer-beyond .btn-primary{color:#080808;border-color:#f2f0e9;box-shadow:none}
+#scene-about .btn-primary:hover,#scene-approach .btn-primary:hover,#scene-stack .btn-primary:hover,#scene-contact .btn-primary:hover{background:#fffdf7;filter:none}
+#scene-about .btn-ghost,#scene-approach .btn-ghost,#scene-stack .btn-ghost,#scene-contact .btn-ghost{color:#e8e4dc;border-color:rgba(242,240,233,.3)}
+#scene-about .btn-ghost:hover,#scene-approach .btn-ghost:hover,#scene-stack .btn-ghost:hover,#scene-contact .btn-ghost:hover{border-color:#f2f0e9;color:#fff}
+#scene-about .sv-back:hover,#scene-approach .sv-back:hover,#scene-stack .sv-back:hover,#scene-contact .sv-back:hover{border-color:rgba(242,240,233,.55);color:#f2f0e9}
+#scene-about .nb-card,#scene-about .facts,#scene-about .about-copy{background:rgba(12,12,12,.74);border-color:rgba(242,240,233,.13)}
+#scene-contact .contact-card{background:rgba(12,12,12,.74);border-color:rgba(242,240,233,.13);box-shadow:none}
+#scene-stack .stack-col{background:rgba(12,12,12,.66);border-color:rgba(242,240,233,.12)}
+#scene-approach .steps li{background:rgba(12,12,12,.66);border-color:rgba(242,240,233,.12)}
