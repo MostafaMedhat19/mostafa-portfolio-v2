@@ -101,3 +101,33 @@ html:not([data-theme="light"]) .room-theme .ico-sun{display:block}
 html[data-theme="light"] .room-theme .ico-moon{display:block}
 html[data-theme="light"] .room-theme{color:#1a1a1a;background:rgba(250,247,242,.7);border-color:rgba(0,0,0,.14)}
 @media (max-width:760px){.room-theme{width:36px;height:36px;top:12px;inset-inline-end:12px;opacity:.55}.room-theme svg{width:16px;height:16px}}
+
+/* ---- works scene: monochrome pass (brief: #080808 ground, warm-white ink, red only on the phone) ---- */
+#scene-works{background:#080808}
+#scene-works .sv-bg{filter:grayscale(1) contrast(1.08) brightness(.6)}
+#scene-works .sv-bg::after{background:linear-gradient(to left,rgba(8,8,8,.97) 0%,rgba(8,8,8,.92) 40%,rgba(8,8,8,.66) 70%,rgba(8,8,8,.34) 100%)}
+#scene-works .label{color:#8f8b84}
+#scene-works .label .mono{color:#b8b8b8}
+#scene-works .sec-head h2,#scene-works .all-head h3{color:#f2f0e9}
+#scene-works .sec-lede{color:#a9a5a0}
+#scene-works .fcard{background:rgba(12,12,12,.74);border-color:rgba(242,240,233,.13);box-shadow:none;-webkit-backdrop-filter:blur(9px);backdrop-filter:blur(9px)}
+#scene-works .fcard:hover{border-color:rgba(242,240,233,.32)}
+#scene-works .fcard-img{filter:grayscale(1) contrast(1.06) brightness(1.16)}
+#scene-works .fcard h3{color:#f2f0e9}
+#scene-works .fcard p{color:#b8b8b8}
+#scene-works .fcard-top .num{-webkit-text-stroke:1.2px rgba(242,240,233,.26);opacity:.55}
+#scene-works .tag{background:rgba(242,240,233,.07);color:#ddd9d1;border-color:rgba(242,240,233,.2)}
+#scene-works .chips li{background:transparent;border-color:rgba(242,240,233,.18);color:#c9c5bd}
+#scene-works .btn-primary{background:#f2f0e9;border-color:#f2f0e9;color:#080808;box-shadow:none}
+#scene-works .btn-primary:hover{filter:none;background:#fffdf7}
+#scene-works .btn-ghost{color:#e8e4dc;border-color:rgba(242,240,233,.3)}
+#scene-works .btn-ghost:hover{border-color:#f2f0e9;color:#fff}
+#scene-works .plist{border-top-color:rgba(242,240,233,.16)}
+#scene-works .plist li{border-bottom-color:rgba(242,240,233,.11)}
+#scene-works .plist a:hover{background:rgba(242,240,233,.05)}
+#scene-works .p-name{color:#f2f0e9}
+#scene-works .p-desc{color:#a9a5a0}
+#scene-works .p-tag{border-color:rgba(242,240,233,.22);color:#b8b8b8}
+#scene-works .p-arrow{color:#8f8b84}
+#scene-works .plist a:hover .p-arrow{color:#f2f0e9}
+#scene-works .sv-back:hover{border-color:rgba(242,240,233,.55);color:#f2f0e9}
