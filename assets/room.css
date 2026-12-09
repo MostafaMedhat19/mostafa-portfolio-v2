@@ -155,3 +155,13 @@ html[data-theme="light"] .room-theme{color:#1a1a1a;background:rgba(250,247,242,.
 #scene-contact .contact-card{background:rgba(12,12,12,.74);border-color:rgba(242,240,233,.13);box-shadow:none}
 #scene-stack .stack-col{background:rgba(12,12,12,.66);border-color:rgba(242,240,233,.12)}
 #scene-approach .steps li{background:rgba(12,12,12,.66);border-color:rgba(242,240,233,.12)}
+
+/* ---- contact scene on phones: give the red phone room above the card ---- */
+@media (max-width:760px){
+  #scene-contact .sv-bg{background-position:28% 50%;background-size:cover}
+  #scene-contact .sv-inner{display:flex;flex-direction:column;justify-content:flex-end;min-height:100svh;padding-top:44svh;padding-bottom:max(16px,env(safe-area-inset-bottom))}
+  #scene-contact .wrap{width:100%}
+  #scene-contact .contact-card{width:100%;padding:22px 18px}
+  #scene-contact .contact-actions{flex-direction:column;align-items:stretch}
+  #scene-contact .contact-actions .btn{width:100%;justify-content:center}
+}
