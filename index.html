@@ -17,53 +17,17 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="assets/styles.css?v=33">
-  <link rel="stylesheet" href="assets/room.css?v=20">
+  <link rel="stylesheet" href="assets/room.css?v=21">
 </head>
 <body>
 <div class="grain" aria-hidden="true"></div>
 <div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
 
-<header class="topbar" id="dock">
-  <a class="brand" href="#top" aria-label="مصطفى مدحت — للأعلى">
-    <img class="brand-avatar" src="assets/avatar.webp" alt="مصطفى مدحت" width="240" height="240">
-    <span class="brand-name">مصطفى مدحت</span>
-  </a>
-  <button class="menu-trigger" id="menuBtn" type="button" aria-expanded="false" aria-controls="mobileMenu">
-    <span>القائمة</span>
-    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
-  </button>
-  <div class="menu-panel" id="mobileMenu" hidden>
-    <p class="mp-label">تنقّل</p>
-    <div class="mp-cards">
-      <a class="mp-card" href="#works" data-nav="works">
-        <span class="mp-num mono">01</span>
-        <span class="mp-title">المشاريع</span>
-        <span class="mp-sub">شغل منشور على النت</span>
-      </a>
-      <a class="mp-card" href="#approach" data-nav="approach">
-        <span class="mp-num mono">02</span>
-        <span class="mp-title">طريقة الشغل</span>
-        <span class="mp-sub">من الفكرة للرابط</span>
-      </a>
-      <a class="mp-card" href="#about" data-nav="about">
-        <span class="mp-num mono">03</span>
-        <span class="mp-title">عني</span>
-        <span class="mp-sub">مين مصطفى</span>
-      </a>
-    </div>
-    <ul class="mp-list">
-      <li><a href="#stack" data-nav="stack">الأدوات <span class="mono">C# · Angular · SQL</span></a></li>
-      <li><a href="#contact" data-nav="contact">تواصل <span class="mono">WhatsApp</span></a></li>
-    </ul>
-    <div class="mp-foot">
-      <a class="btn btn-primary" href="#contact">كلّمني</a>
-      <button class="icon-btn" id="themeBtn" type="button" aria-label="تبديل الوضع الليلي" title="الوضع">
-        <svg class="ico-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M18.7 5.3l-1.6 1.6M6.9 17.1l-1.6 1.6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
-        <svg class="ico-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.4A8.2 8.2 0 0 1 9.6 4a8.4 8.4 0 1 0 10.4 10.4z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
-      </button>
-    </div>
-  </div>
-</header>
+
+<button class="room-theme" id="themeBtn" type="button" aria-label="تبديل الوضع الليلي" title="الوضع">
+  <svg class="ico-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M18.7 5.3l-1.6 1.6M6.9 17.1l-1.6 1.6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+  <svg class="ico-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.4A8.2 8.2 0 0 1 9.6 4a8.4 8.4 0 1 0 10.4 10.4z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+</button>
 
 <main id="top">
   <section class="scene-view is-active" id="scene-home" aria-label="الأوضة">

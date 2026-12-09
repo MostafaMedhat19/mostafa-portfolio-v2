@@ -91,3 +91,13 @@
   .rm-keys{padding:18px 14px 6px;gap:10px}
 }
 @media (prefers-reduced-motion:reduce){.rl,.cl,.rm-steam i,.rm-dust b{animation:none!important}.rm-night,.rm-glow,.rm-tip,.rm-dot{transition:none}}
+
+/* ---- theme toggle: single corner control, no navbar ---- */
+.room-theme{position:fixed;inset-inline-end:14px;top:14px;z-index:70;display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;padding:0;border-radius:50%;border:1px solid rgba(242,240,233,.22);background:rgba(8,8,8,.42);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);color:#f2f0e9;opacity:.62;transition:opacity .25s ease,border-color .25s ease,background .25s ease;cursor:pointer}
+.room-theme:hover,.room-theme:focus-visible{opacity:1;border-color:rgba(242,240,233,.5);background:rgba(8,8,8,.66)}
+.room-theme svg{width:18px;height:18px;display:none}
+html[data-theme="dark"] .room-theme .ico-sun,
+html:not([data-theme="light"]) .room-theme .ico-sun{display:block}
+html[data-theme="light"] .room-theme .ico-moon{display:block}
+html[data-theme="light"] .room-theme{color:#1a1a1a;background:rgba(250,247,242,.7);border-color:rgba(0,0,0,.14)}
+@media (max-width:760px){.room-theme{width:36px;height:36px;top:12px;inset-inline-end:12px;opacity:.55}.room-theme svg{width:16px;height:16px}}
