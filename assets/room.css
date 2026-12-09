@@ -140,8 +140,9 @@ html[data-theme="light"] .room-theme{color:#1a1a1a;background:rgba(250,247,242,.
   --accent:#f2f0e9;--accent-soft:rgba(242,240,233,.07);
   --shadow:none;background:#080808;
 }
-#scene-about .sv-bg,#scene-approach .sv-bg,#scene-stack .sv-bg,#scene-contact .sv-bg,
+#scene-about .sv-bg,#scene-approach .sv-bg,#scene-stack .sv-bg,
 #layer-story .sv-bg,#layer-beyond .sv-bg{filter:grayscale(1) contrast(1.06) brightness(.58)}
+#scene-contact .sv-bg{filter:contrast(1.08) brightness(.74) saturate(1.1)}
 #scene-about .tag,#scene-approach .tag,#scene-stack .tag,#scene-contact .tag,
 #layer-story .tag,#layer-beyond .tag{background:rgba(242,240,233,.07);color:#ddd9d1;border-color:rgba(242,240,233,.2)}
 #scene-about .btn-primary,#scene-approach .btn-primary,#scene-stack .btn-primary,#scene-contact .btn-primary,
