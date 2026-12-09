@@ -228,3 +228,5 @@ html[data-theme="light"] #scene-works .sv-back{background:rgba(255,255,255,.8);b
 html[data-theme="light"] #scene-works .fcard-top .num{-webkit-text-stroke:1.2px rgba(20,18,16,.28);opacity:.7}
 html[data-theme="light"] #scene-contact .sv-bg{filter:contrast(1.06) brightness(.88) saturate(1.2);opacity:.95}
 html[data-theme="light"] #scene-contact .sv-bg::after{background:linear-gradient(to left,rgba(244,241,234,.92) 0%,rgba(244,241,234,.72) 34%,rgba(244,241,234,.34) 70%,rgba(244,241,234,.06) 100%)}
+html[data-theme="light"] #scene-contact .sv-bg{background-image:url(scene-contact-red-light.webp)!important;filter:none;opacity:1}
+html[data-theme="light"] #scene-contact .sv-bg::after{background:none}
