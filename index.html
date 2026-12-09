@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="assets/styles.css?v=33">
-  <link rel="stylesheet" href="assets/room.css?v=12">
+  <link rel="stylesheet" href="assets/room.css?v=19">
 </head>
 <body>
 <div class="grain" aria-hidden="true"></div>
@@ -70,16 +70,18 @@
     <div class="rm" id="room" data-mode="day">
       <div class="rm-bg" aria-hidden="true"></div>
       <div class="rm-stage" id="roomStage">
+        <div class="rm-inner" id="roomInner">
         <img class="rl rl-plate" src="assets/room/plate.webp" alt="أوضة مطور قديمة بالأبيض والأسود، شباك على القاهرة" width="1672" height="941" fetchpriority="high">
-        <img class="rl rl-books" src="assets/room/books.webp" alt="رفوف الكتب" style="left:64.593%;top:45.165%;width:13.337%;height:15.940%" data-obj="books" data-tip="العدة اللي بشتغل بيها" data-go="stack">
-        <img class="rl rl-papers" src="assets/room/papers.webp" alt="رسومات ومخططات" style="left:62.081%;top:86.079%;width:29.486%;height:13.709%" data-obj="papers" data-tip="من أول الفكرة لحد الإطلاق" data-go="approach">
-        <img class="rl rl-notebook" src="assets/room/notebook.webp" alt="دفتر مفتوح" style="left:37.022%;top:83.634%;width:27.153%;height:8.820%" data-obj="notebook" data-tip="الحكاية مش كلها كود" data-go="about">
-        <img class="rl rl-laptop" src="assets/room/laptop.webp" alt="لابتوب" style="left:14.773%;top:58.767%;width:25.179%;height:27.418%" data-obj="laptop" data-tip="شغلي كله هنا" data-go="works">
-        <img class="rl rl-lamp" src="assets/room/lamp.webp" alt="مصباح مكتب" style="left:8.014%;top:34.857%;width:20.993%;height:39.745%" data-obj="lamp" data-tip="نغيّر جو الأوضة؟">
-        <img class="rl rl-phone" src="assets/room/phone.webp" alt="تليفون أحمر قديم" style="left:2.572%;top:72.795%;width:18.720%;height:20.510%" data-obj="phone" data-tip="عندك فكرة؟ كلّمني" data-go="contact">
-        <img class="rl rl-cup" src="assets/room/cup.webp" alt="كوب قهوة" style="left:28.289%;top:75.133%;width:9.809%;height:13.709%" data-obj="cup" data-tip="القهوة رقم كام النهارده؟">
-        <img class="rl rl-man" src="assets/room/man.webp" alt="مصطفى" style="left:34.988%;top:14.665%;width:56.818%;height:85.335%">
-        <img class="rl rl-head" src="assets/room/head.webp" alt="مصطفى" style="left:46.651%;top:14.665%;width:28.469%;height:36.132%" data-obj="head" data-tip="أهلاً بيك">
+        <img class="rl rl-books" src="assets/room/books.webp" alt="رفوف الكتب" style="--x:64.593;--y:45.165;--w:13.337;--h:15.940" data-obj="books" data-tip="العدة اللي بشتغل بيها" data-go="stack">
+        <img class="rl rl-papers" src="assets/room/papers.webp" alt="رسومات ومخططات" style="--x:62.081;--y:86.079;--w:29.486;--h:13.709" data-obj="papers" data-tip="من أول الفكرة لحد الإطلاق" data-go="approach">
+        <img class="rl rl-notebook" src="assets/room/notebook.webp" alt="دفتر مفتوح" style="--x:37.022;--y:83.634;--w:27.153;--h:8.820" data-obj="notebook" data-tip="الحكاية مش كلها كود" data-go="about">
+        <img class="rl rl-laptop" src="assets/room/laptop.webp" alt="لابتوب" style="--x:14.773;--y:58.767;--w:25.179;--h:27.418" data-obj="laptop" data-tip="شغلي كله هنا" data-go="works">
+        <img class="rl rl-lamp" src="assets/room/lamp.webp" alt="مصباح مكتب" style="--x:8.014;--y:34.857;--w:20.993;--h:39.745" data-obj="lamp" data-tip="نغيّر جو الأوضة؟">
+        <img class="rl rl-phone" src="assets/room/phone.webp" alt="تليفون أحمر قديم" style="--x:2.572;--y:72.795;--w:18.720;--h:20.510" data-obj="phone" data-tip="عندك فكرة؟ كلّمني" data-go="contact">
+        <img class="rl rl-cup" src="assets/room/cup.webp" alt="كوب قهوة" style="--x:28.289;--y:75.133;--w:9.809;--h:13.709" data-obj="cup" data-tip="القهوة رقم كام النهارده؟">
+        <img class="rl rl-man" src="assets/room/man.webp" alt="مصطفى" style="--x:34.988;--y:14.665;--w:56.818;--h:85.335">
+        <img class="rl rl-head" src="assets/room/head.webp" alt="مصطفى" style="--x:46.651;--y:14.665;--w:28.469;--h:36.132" data-obj="head" data-tip="أهلاً بيك">
+        </div>
         <div class="rm-sky" aria-hidden="true"><i class="cl c1"></i><i class="cl c2"></i><i class="cl c3"></i></div>
         <div class="rm-steam" aria-hidden="true"><i></i><i></i><i></i></div>
         <div class="rm-dust" aria-hidden="true"></div>
@@ -96,6 +98,7 @@
         <nav class="rm-keys" aria-label="عناصر الأوضة">
         <button type="button" data-go="works">أعمالي</button><button type="button" data-go="about">عني</button><button type="button" data-go="approach">طريقة الشغل</button><button type="button" data-go="stack">الأدوات</button><button type="button" data-go="contact">تواصل</button><button type="button" id="modeBtn" aria-pressed="false">نغيّر جو الأوضة</button>
       </nav>
+        <p class="rm-hint" id="roomHint">دوس على أي حاجة في الأوضة</p>
       </div>
     </div>
   </section>
@@ -422,6 +425,6 @@
       </button>
       <input class="sp-range" id="volSlider" type="range" min="0" max="100" value="70" aria-label="مستوى الصوت">
     </div>
-<script src="assets/room.js?v=10" defer></script>
+<script src="assets/room.js?v=14" defer></script>
 </body>
 </html>

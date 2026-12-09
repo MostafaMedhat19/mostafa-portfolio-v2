@@ -7,19 +7,23 @@
   var dot = document.getElementById('roomDot'), hint = document.getElementById('roomHint');
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var mobile = window.matchMedia('(max-width:760px)');
+  var inner = document.getElementById('roomInner');
+  var WIN = 1050, OFF = 280;
+  function fitInner() {
+    if (!inner) return;
+    if (!mobile.matches) { inner.style.transform = ''; return; }
+    var w = stage.clientWidth || window.innerWidth || 390;
+    var s = w / WIN;
+    inner.style.transform = 'translate(' + (-OFF * s).toFixed(2) + 'px,0) scale(' + s.toFixed(5) + ')';
+  }
+  fitInner();
+  window.addEventListener('resize', fitInner);
+  if (mobile.addEventListener) mobile.addEventListener('change', fitInner);
   var layers = Array.prototype.slice.call(stage.querySelectorAll('[data-obj]'));
   var man = stage.querySelector('.rl-man'), head = stage.querySelector('.rl-head');
   var objs = []; // top-most first
   var order = ['cup', 'phone', 'lamp', 'laptop', 'head', 'man', 'notebook', 'papers', 'books'];
 
-  /* mobile: wrap stage in a pannable strip, add the title below */
-  if (mobile.matches) {
-    var wrap = document.createElement('div'); wrap.className = 'rm-panwrap';
-    stage.parentNode.insertBefore(wrap, stage); wrap.appendChild(stage);
-    var center = function () { wrap.scrollLeft = 0; };
-    center(); requestAnimationFrame(center);
-    window.addEventListener('load', center); setTimeout(center, 400);
-  }
 
   /* alpha hit testing: one offscreen canvas per layer */
   function prep(img, name) {
@@ -41,14 +45,11 @@
   });
   function group(n) { return (n === 'head' || n === 'man') ? ['man', 'head'] : [n]; }
   function hitAt(px, py) {
-    var r = stage.getBoundingClientRect();
-    var x = (px - r.left) / r.width * 100, y = (py - r.top) / r.height * 100;
     for (var i = 0; i < objs.length; i++) {
-      var o = objs[i], el = o.img;
-      var L = parseFloat(el.style.left), T = parseFloat(el.style.top), W = parseFloat(el.style.width), H = parseFloat(el.style.height);
-      if (x < L || x > L + W || y < T || y > T + H) continue;
-      if (!o.ok) { return o; }
-      var ix = Math.floor((x - L) / W * o.c.width), iy = Math.floor((y - T) / H * o.c.height);
+      var o = objs[i], el = o.img, r = el.getBoundingClientRect();
+      if (px < r.left || px > r.right || py < r.top || py > r.bottom) continue;
+      if (!o.ok) return o;
+      var ix = Math.floor((px - r.left) / r.width * o.c.width), iy = Math.floor((py - r.top) / r.height * o.c.height);
       if (ix < 0 || iy < 0 || ix >= o.c.width || iy >= o.c.height) continue;
       if (o.ctx.getImageData(ix, iy, 1, 1).data[3] > 60) return o;
     }
@@ -59,8 +60,8 @@
   var tipFor = { man: 'أهلاً بيك', head: 'أهلاً بيك' };
   function bboxTop(o) {
     var el = o.name === 'man' || o.name === 'head' ? head : o.img;
-    var L = parseFloat(el.style.left), T = parseFloat(el.style.top), W = parseFloat(el.style.width);
-    return { x: L + W / 2, y: T };
+    var sr = stage.getBoundingClientRect(), r = el.getBoundingClientRect();
+    return { x: (r.left + r.width / 2 - sr.left) / sr.width * 100, y: (r.top - sr.top) / sr.height * 100 };
   }
   function show(o) {
     var names = group(o.name);
@@ -69,7 +70,12 @@
     var txt = o.img.getAttribute('data-tip') || tipFor[o.name] || '';
     if (o.name === 'man' || o.name === 'head') txt = 'أهلاً بيك';
     tipText.textContent = txt;
-    tip.style.left = p.x + '%'; tip.style.top = p.y + '%';
+    var sr = stage.getBoundingClientRect();
+    var tw = tip.offsetWidth || 150, th = tip.offsetHeight || 30;
+    var px = p.x / 100 * sr.width, py = p.y / 100 * sr.height;
+    px = Math.max(tw / 2 + 8, Math.min(sr.width - tw / 2 - 8, px));
+    if (py - th - 8 < 2) py = th + 10;
+    tip.style.left = (px / sr.width * 100) + '%'; tip.style.top = (py / sr.height * 100) + '%';
     dot.style.left = p.x + '%'; dot.style.top = p.y + '%';
     tip.classList.add('on'); dot.classList.add('on');
     stage.style.cursor = 'pointer';
